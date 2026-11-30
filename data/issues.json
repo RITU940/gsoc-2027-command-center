@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T11:20:10+00:00",
+  "generated_at": "2026-11-30T12:10:28+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -50,6 +50,19 @@
       ],
       "updated_at": "2026-11-25T16:37:50Z",
       "comments": 5,
+      "assignees": [],
+      "score": 100
+    },
+    {
+      "repo": "weecology/DeepForest",
+      "number": 999,
+      "title": "Fix 'Working with deepforest data' docs page",
+      "url": "https://github.com/weecology/DeepForest/issues/999",
+      "labels": [
+        "good first issue"
+      ],
+      "updated_at": "2026-11-30T03:33:49Z",
+      "comments": 10,
       "assignees": [],
       "score": 100
     },
@@ -160,19 +173,6 @@
         "good first issue"
       ],
       "updated_at": "2026-09-06T15:30:53Z",
-      "comments": 5,
-      "assignees": [],
-      "score": 93
-    },
-    {
-      "repo": "weecology/DeepForest",
-      "number": 999,
-      "title": "Fix 'Working with deepforest data' docs page",
-      "url": "https://github.com/weecology/DeepForest/issues/999",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-07-29T18:00:59Z",
       "comments": 5,
       "assignees": [],
       "score": 93
@@ -420,21 +420,6 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 39339,
-      "title": "[Bug]: [CPU] GatedDeltaNet: infer() after CompiledModel::release_memory() with unchanged input shapes fails with \"Memory has not been allocated\"",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/39339",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-11-03T03:35:56Z",
-      "comments": 6,
-      "assignees": [
-        "muntasir-396"
-      ],
-      "score": 84
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
       "number": 39878,
       "title": "[Bug]: [CPU] common+snippets transformations produce value mismatch in a PullReshape-GroupedStridedSlice graph",
       "url": "https://github.com/openvinotoolkit/openvino/issues/39878",
@@ -657,22 +642,6 @@
       "score": 79
     },
     {
-      "repo": "openvinotoolkit/openvino",
-      "number": 29689,
-      "title": "[Good First Issue]: Support aten::affine_grid_generator",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/29689",
-      "labels": [
-        "good first issue",
-        "no_stale"
-      ],
-      "updated_at": "2026-10-28T00:29:22Z",
-      "comments": 10,
-      "assignees": [
-        "Raakshass"
-      ],
-      "score": 79
-    },
-    {
       "repo": "processing/p5.js",
       "number": 6152,
       "title": "noiseMode(SIMPLEX) add-on library",
@@ -851,6 +820,22 @@
         "yahia317"
       ],
       "score": 77
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 29689,
+      "title": "[Good First Issue]: Support aten::affine_grid_generator",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/29689",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-10-28T00:29:22Z",
+      "comments": 10,
+      "assignees": [
+        "Raakshass"
+      ],
+      "score": 75
     },
     {
       "repo": "processing/p5.js",
@@ -1061,23 +1046,6 @@
       "assignees": [
         "p-wysocki",
         "kireeti-ai"
-      ],
-      "score": 72
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 29325,
-      "title": "[Good First Issue]: enable PIR format for PDPD FE",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/29325",
-      "labels": [
-        "good first issue",
-        "category: PDPD FE",
-        "no_stale"
-      ],
-      "updated_at": "2026-10-29T05:13:21Z",
-      "comments": 37,
-      "assignees": [
-        "Advait2912"
       ],
       "score": 72
     },
@@ -1353,6 +1321,39 @@
       "comments": 18,
       "assignees": [
         "skx56"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 29325,
+      "title": "[Good First Issue]: enable PIR format for PDPD FE",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/29325",
+      "labels": [
+        "good first issue",
+        "category: PDPD FE",
+        "no_stale"
+      ],
+      "updated_at": "2026-10-29T05:13:21Z",
+      "comments": 37,
+      "assignees": [
+        "Advait2912"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 29630,
+      "title": "[Good First Issue]: Support request for aten::pop and aten::reverse",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/29630",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-10-17T14:21:31Z",
+      "comments": 31,
+      "assignees": [
+        "akibjawad"
       ],
       "score": 68
     },
