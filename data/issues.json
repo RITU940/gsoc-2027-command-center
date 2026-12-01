@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:10:28+00:00",
+  "generated_at": "2026-12-01T19:50:28+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -301,23 +301,6 @@
       "score": 88
     },
     {
-      "repo": "processing/p5.js",
-      "number": 8884,
-      "title": "[p5.js 2.0+ Bug Report]: Floats in strands shaders are always rounded to 4 decimals",
-      "url": "https://github.com/processing/p5.js/issues/8884",
-      "labels": [
-        "Help Wanted",
-        "Area:WebGL",
-        "p5.js 2.0+",
-        "p5.strands",
-        "Area:WebGPU"
-      ],
-      "updated_at": "2026-11-14T17:05:54Z",
-      "comments": 19,
-      "assignees": [],
-      "score": 88
-    },
-    {
       "repo": "OSGeo/grass",
       "number": 1495,
       "title": "[Bug] r.fillnulls tests no nulls case by using error message text",
@@ -419,24 +402,6 @@
       "score": 84
     },
     {
-      "repo": "openvinotoolkit/openvino",
-      "number": 39878,
-      "title": "[Bug]: [CPU] common+snippets transformations produce value mismatch in a PullReshape-GroupedStridedSlice graph",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/39878",
-      "labels": [
-        "bug",
-        "good first issue",
-        "support_request"
-      ],
-      "updated_at": "2026-11-25T05:06:15Z",
-      "comments": 5,
-      "assignees": [
-        "v-Golubev",
-        "ADITYASINGH1206"
-      ],
-      "score": 84
-    },
-    {
       "repo": "processing/p5.js",
       "number": 7486,
       "title": "[p5.js 2.0 Beta Bug Report]: Some google fonts don't load",
@@ -511,6 +476,21 @@
       "updated_at": "2023-03-05T15:40:11Z",
       "comments": 2,
       "assignees": [],
+      "score": 83
+    },
+    {
+      "repo": "weecology/DeepForest",
+      "number": 997,
+      "title": "Improve deepforest.utilities.read_file for reading a .shp that doesn't have a image_path column",
+      "url": "https://github.com/weecology/DeepForest/issues/997",
+      "labels": [
+        "good first issue"
+      ],
+      "updated_at": "2026-12-01T03:36:16Z",
+      "comments": 2,
+      "assignees": [
+        "bw4sz"
+      ],
       "score": 83
     },
     {
@@ -627,15 +607,15 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 29655,
-      "title": "[Good First Issue]: Enabling aten:reverse functionality",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/29655",
+      "number": 29689,
+      "title": "[Good First Issue]: Support torch.nn.functional.affine_grid() in exported PyTorch models",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/29689",
       "labels": [
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-11-03T03:31:52Z",
-      "comments": 7,
+      "updated_at": "2026-12-01T17:37:08Z",
+      "comments": 10,
       "assignees": [
         "Raakshass"
       ],
@@ -675,21 +655,6 @@
       "assignees": [
         "reshma045"
       ],
-      "score": 79
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8274,
-      "title": "[p5.js 2.0 Bug Report]: That one font test is flaky",
-      "url": "https://github.com/processing/p5.js/issues/8274",
-      "labels": [
-        "Area:Typography",
-        "Help Wanted",
-        "p5.js 2.0+"
-      ],
-      "updated_at": "2026-06-02T15:43:19Z",
-      "comments": 27,
-      "assignees": [],
       "score": 79
     },
     {
@@ -773,6 +738,23 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
+      "number": 21177,
+      "title": "[Bug]: Cannot get length of dynamic dimension",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/21177",
+      "labels": [
+        "good first issue",
+        "category: transformations",
+        "support_request"
+      ],
+      "updated_at": "2026-12-01T09:03:39Z",
+      "comments": 41,
+      "assignees": [
+        "Rahuldrabit"
+      ],
+      "score": 77
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
       "number": 23549,
       "title": "[Good First Issue]: [OP CONFORMANCE][TEMPLATE] 2 broadcast tests are failed in op conformance",
       "url": "https://github.com/openvinotoolkit/openvino/issues/23549",
@@ -790,24 +772,6 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 23556,
-      "title": "[Good First Issue]: [OP CONFORMANCE][TEMPLATE] Add test in op conformance fails",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/23556",
-      "labels": [
-        "good first issue",
-        "conformance",
-        "Stale",
-        "no_stale"
-      ],
-      "updated_at": "2026-11-21T00:24:04Z",
-      "comments": 22,
-      "assignees": [
-        "Udayscode"
-      ],
-      "score": 77
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
       "number": 39327,
       "title": "[Bug]: [CPU] CompiledModel::release_memory() keeps the Loop DynamicBuffer, the oneDNN scratchpad and StridedSlice index buffers sized by an earlier large input",
       "url": "https://github.com/openvinotoolkit/openvino/issues/39327",
@@ -820,22 +784,6 @@
         "yahia317"
       ],
       "score": 77
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 29689,
-      "title": "[Good First Issue]: Support aten::affine_grid_generator",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/29689",
-      "labels": [
-        "good first issue",
-        "no_stale"
-      ],
-      "updated_at": "2026-10-28T00:29:22Z",
-      "comments": 10,
-      "assignees": [
-        "Raakshass"
-      ],
-      "score": 75
     },
     {
       "repo": "processing/p5.js",
@@ -1018,6 +966,23 @@
       "score": 73
     },
     {
+      "repo": "openvinotoolkit/openvino",
+      "number": 21175,
+      "title": "[Bug]: Dimension of data input shape along 'axis': 7 must be evenly divisible by 'num_splits' attribute value: 4",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/21175",
+      "labels": [
+        "good first issue",
+        "support_request",
+        "category: ONNX FE"
+      ],
+      "updated_at": "2026-10-12T18:33:00Z",
+      "comments": 19,
+      "assignees": [
+        "geeky33"
+      ],
+      "score": 73
+    },
+    {
       "repo": "OSGeo/grass",
       "number": 2185,
       "title": "[Bug] Some temporal tests can sometimes take more than 4 mins",
@@ -1052,13 +1017,13 @@
     {
       "repo": "openvinotoolkit/openvino",
       "number": 29685,
-      "title": "[Good First Issue]: Support aten::_sparse_mm",
+      "title": "[Good First Issue]: Support torch.sparse.mm() with dense inputs in exported PyTorch models",
       "url": "https://github.com/openvinotoolkit/openvino/issues/29685",
       "labels": [
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-11-13T04:24:19Z",
+      "updated_at": "2026-12-01T17:37:08Z",
       "comments": 14,
       "assignees": [
         "skx56"
@@ -1074,8 +1039,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-11-25T15:28:28Z",
-      "comments": 73,
+      "updated_at": "2026-11-30T15:43:06Z",
+      "comments": 78,
       "assignees": [
         "kkm121"
       ],
@@ -1084,14 +1049,14 @@
     {
       "repo": "openvinotoolkit/openvino",
       "number": 29709,
-      "title": "[Good First Issue]: Support aten::poisson",
+      "title": "[Good First Issue]: Support torch.poisson() in exported PyTorch models",
       "url": "https://github.com/openvinotoolkit/openvino/issues/29709",
       "labels": [
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-11-25T15:21:02Z",
-      "comments": 44,
+      "updated_at": "2026-12-01T17:37:08Z",
+      "comments": 46,
       "assignees": [
         "ktk-07"
       ],
@@ -1116,13 +1081,13 @@
     {
       "repo": "openvinotoolkit/openvino",
       "number": 29716,
-      "title": "[Good First Issue]: Support aten::uniform_",
+      "title": "[Good First Issue]: Support Tensor.uniform_() in exported PyTorch models",
       "url": "https://github.com/openvinotoolkit/openvino/issues/29716",
       "labels": [
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-11-03T03:31:29Z",
+      "updated_at": "2026-12-01T17:37:08Z",
       "comments": 25,
       "assignees": [
         "geeky33"
@@ -1161,6 +1126,21 @@
       "assignees": [
         "Homaid"
       ],
+      "score": 72
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 8274,
+      "title": "[p5.js 2.0 Bug Report]: That one font test is flaky",
+      "url": "https://github.com/processing/p5.js/issues/8274",
+      "labels": [
+        "Area:Typography",
+        "Help Wanted",
+        "p5.js 2.0+"
+      ],
+      "updated_at": "2026-06-02T15:43:19Z",
+      "comments": 27,
+      "assignees": [],
       "score": 72
     },
     {
@@ -1293,6 +1273,55 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
+      "number": 23001,
+      "title": "[Feature Request]: Add clamp functionality to input.preprocess",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/23001",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "feature"
+      ],
+      "updated_at": "2026-10-17T14:21:27Z",
+      "comments": 32,
+      "assignees": [
+        "newbhumika"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 23004,
+      "title": "[Good First Issue]: Implement PostProcess \"mean/scale\" operators method",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/23004",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-10-17T14:21:30Z",
+      "comments": 18,
+      "assignees": [
+        "corepacket"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 23069,
+      "title": "[Good First Issue]: Possible Conditional Compilation Optimization for type_to_fuse_map",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/23069",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-10-13T14:14:25Z",
+      "comments": 27,
+      "assignees": [
+        "Nishant-ZFYII"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
       "number": 24996,
       "title": "[Good First Issue]: Extend `PrePostProcessor` module with `Clamp`",
       "url": "https://github.com/openvinotoolkit/openvino/issues/24996",
@@ -1304,23 +1333,6 @@
       "comments": 17,
       "assignees": [
         "vsd2027"
-      ],
-      "score": 68
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 28707,
-      "title": "[Good First Issue]: Support aten::Delete aten::str aten::take",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/28707",
-      "labels": [
-        "good first issue",
-        "category: PyTorch FE",
-        "no_stale"
-      ],
-      "updated_at": "2026-10-24T16:05:12Z",
-      "comments": 18,
-      "assignees": [
-        "skx56"
       ],
       "score": 68
     },
@@ -1338,22 +1350,6 @@
       "comments": 37,
       "assignees": [
         "Advait2912"
-      ],
-      "score": 68
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 29630,
-      "title": "[Good First Issue]: Support request for aten::pop and aten::reverse",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/29630",
-      "labels": [
-        "good first issue",
-        "no_stale"
-      ],
-      "updated_at": "2026-10-17T14:21:31Z",
-      "comments": 31,
-      "assignees": [
-        "akibjawad"
       ],
       "score": 68
     },
@@ -1521,6 +1517,21 @@
       "score": 67
     },
     {
+      "repo": "processing/p5.js",
+      "number": 7737,
+      "title": "Support for Top-Level Global Mode",
+      "url": "https://github.com/processing/p5.js/issues/7737",
+      "labels": [
+        "Feature Request",
+        "Area:Core",
+        "Help Wanted"
+      ],
+      "updated_at": "2026-06-01T14:08:38Z",
+      "comments": 35,
+      "assignees": [],
+      "score": 67
+    },
+    {
       "repo": "weecology/DeepForest",
       "number": 370,
       "title": "No background class",
@@ -1533,21 +1544,6 @@
       "updated_at": "2025-07-03T17:11:43Z",
       "comments": 11,
       "assignees": [],
-      "score": 67
-    },
-    {
-      "repo": "weecology/DeepForest",
-      "number": 997,
-      "title": "Improve deepforest.utilities.read_file for reading a .shp that doesn't have a image_path column",
-      "url": "https://github.com/weecology/DeepForest/issues/997",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2025-12-19T10:03:03Z",
-      "comments": 1,
-      "assignees": [
-        "bw4sz"
-      ],
       "score": 67
     },
     {
