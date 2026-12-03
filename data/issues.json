@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:50:28+00:00",
+  "generated_at": "2026-12-03T00:59:38+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -48,21 +48,8 @@
         "Good First Issue",
         "p5.js 2.0+"
       ],
-      "updated_at": "2026-11-25T16:37:50Z",
-      "comments": 5,
-      "assignees": [],
-      "score": 100
-    },
-    {
-      "repo": "weecology/DeepForest",
-      "number": 999,
-      "title": "Fix 'Working with deepforest data' docs page",
-      "url": "https://github.com/weecology/DeepForest/issues/999",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-11-30T03:33:49Z",
-      "comments": 10,
+      "updated_at": "2026-12-02T07:28:00Z",
+      "comments": 6,
       "assignees": [],
       "score": 100
     },
@@ -119,6 +106,19 @@
       ],
       "updated_at": "2026-11-25T16:37:53Z",
       "comments": 8,
+      "assignees": [],
+      "score": 95
+    },
+    {
+      "repo": "weecology/DeepForest",
+      "number": 999,
+      "title": "Fix 'Working with deepforest data' docs page",
+      "url": "https://github.com/weecology/DeepForest/issues/999",
+      "labels": [
+        "good first issue"
+      ],
+      "updated_at": "2026-12-02T03:32:56Z",
+      "comments": 11,
       "assignees": [],
       "score": 95
     },
@@ -1016,6 +1016,23 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
+      "number": 23074,
+      "title": "[Good First Issue]: Include HW plugin properties in supported_properties in BATCH Plugin",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/23074",
+      "labels": [
+        "good first issue",
+        "Stale",
+        "no_stale"
+      ],
+      "updated_at": "2026-12-03T00:33:05Z",
+      "comments": 29,
+      "assignees": [
+        "Danchi-1"
+      ],
+      "score": 72
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
       "number": 29685,
       "title": "[Good First Issue]: Support torch.sparse.mm() with dense inputs in exported PyTorch models",
       "url": "https://github.com/openvinotoolkit/openvino/issues/29685",
@@ -1596,24 +1613,6 @@
         "Ayaan005-sudo"
       ],
       "score": 63
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 24244,
-      "title": "[Good First Issue]: if operation is incorrectly reporting profiling data in GPU",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/24244",
-      "labels": [
-        "good first issue",
-        "category: GPU",
-        "Stale",
-        "no_stale"
-      ],
-      "updated_at": "2026-11-26T00:23:59Z",
-      "comments": 26,
-      "assignees": [
-        "edwingao28"
-      ],
-      "score": 62
     },
     {
       "repo": "processing/p5.js",
