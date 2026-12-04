@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:59:38+00:00",
+  "generated_at": "2026-12-04T03:31:55+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -110,17 +110,20 @@
       "score": 95
     },
     {
-      "repo": "weecology/DeepForest",
-      "number": 999,
-      "title": "Fix 'Working with deepforest data' docs page",
-      "url": "https://github.com/weecology/DeepForest/issues/999",
+      "repo": "gnuradio/gnuradio",
+      "number": 5114,
+      "title": "fir_filter_blk: add tag handler to set taps",
+      "url": "https://github.com/gnuradio/gnuradio/issues/5114",
       "labels": [
-        "good first issue"
+        "Feature Request",
+        "hacktoberfest",
+        "good first issue",
+        "filter"
       ],
-      "updated_at": "2026-12-02T03:32:56Z",
-      "comments": 11,
+      "updated_at": "2026-12-03T19:09:18Z",
+      "comments": 3,
       "assignees": [],
-      "score": 95
+      "score": 94
     },
     {
       "repo": "OSGeo/grass",
@@ -218,8 +221,8 @@
         "good first issue",
         "wavelet"
       ],
-      "updated_at": "2026-11-08T05:12:12Z",
-      "comments": 5,
+      "updated_at": "2026-12-03T20:02:26Z",
+      "comments": 6,
       "assignees": [],
       "score": 90
     },
@@ -299,6 +302,23 @@
       "comments": 4,
       "assignees": [],
       "score": 88
+    },
+    {
+      "repo": "gnuradio/gnuradio",
+      "number": 3140,
+      "title": "backslashes in Windows pathnames not escaped when selecting a QSS theme",
+      "url": "https://github.com/gnuradio/gnuradio/issues/3140",
+      "labels": [
+        "Bug",
+        "Low",
+        "GRC",
+        "help wanted",
+        "Windows"
+      ],
+      "updated_at": "2026-12-03T17:58:54Z",
+      "comments": 3,
+      "assignees": [],
+      "score": 87
     },
     {
       "repo": "OSGeo/grass",
@@ -460,8 +480,8 @@
         "Help Wanted",
         "p5.js 2.0+"
       ],
-      "updated_at": "2026-11-25T08:24:53Z",
-      "comments": 16,
+      "updated_at": "2026-12-03T15:38:01Z",
+      "comments": 22,
       "assignees": [],
       "score": 83
     },
@@ -572,20 +592,6 @@
       ],
       "updated_at": "2026-06-17T22:16:56Z",
       "comments": 4,
-      "assignees": [],
-      "score": 81
-    },
-    {
-      "repo": "weecology/DeepForest",
-      "number": 859,
-      "title": "Don't run on_validation_epoch_end() during sanity checking if val-accuracy-interval is greater than max epochs.",
-      "url": "https://github.com/weecology/DeepForest/issues/859",
-      "labels": [
-        "good first issue",
-        "API"
-      ],
-      "updated_at": "2025-04-21T04:17:32Z",
-      "comments": 5,
       "assignees": [],
       "score": 81
     },
@@ -721,22 +727,6 @@
       "score": 78
     },
     {
-      "repo": "gnuradio/gnuradio",
-      "number": 5114,
-      "title": "fir_filter_blk: add tag handler to set taps",
-      "url": "https://github.com/gnuradio/gnuradio/issues/5114",
-      "labels": [
-        "Feature Request",
-        "hacktoberfest",
-        "good first issue",
-        "filter"
-      ],
-      "updated_at": "2025-10-14T04:09:36Z",
-      "comments": 2,
-      "assignees": [],
-      "score": 78
-    },
-    {
       "repo": "openvinotoolkit/openvino",
       "number": 21177,
       "title": "[Bug]: Cannot get length of dynamic dimension",
@@ -782,6 +772,21 @@
       "comments": 11,
       "assignees": [
         "yahia317"
+      ],
+      "score": 77
+    },
+    {
+      "repo": "weecology/DeepForest",
+      "number": 999,
+      "title": "Fix 'Working with deepforest data' docs page",
+      "url": "https://github.com/weecology/DeepForest/issues/999",
+      "labels": [
+        "good first issue"
+      ],
+      "updated_at": "2026-12-03T19:58:58Z",
+      "comments": 12,
+      "assignees": [
+        "ozrehan"
       ],
       "score": 77
     },
@@ -1175,23 +1180,6 @@
         "LalitNarayanYadav"
       ],
       "score": 72
-    },
-    {
-      "repo": "gnuradio/gnuradio",
-      "number": 3140,
-      "title": "backslashes in Windows pathnames not escaped when selecting a QSS theme",
-      "url": "https://github.com/gnuradio/gnuradio/issues/3140",
-      "labels": [
-        "Bug",
-        "Low",
-        "GRC",
-        "help wanted",
-        "Windows"
-      ],
-      "updated_at": "2025-03-09T15:30:35Z",
-      "comments": 2,
-      "assignees": [],
-      "score": 71
     },
     {
       "repo": "gnuradio/gnuradio",
