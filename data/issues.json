@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:31:55+00:00",
+  "generated_at": "2026-12-07T11:59:26+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -168,19 +168,6 @@
       "score": 93
     },
     {
-      "repo": "weecology/DeepForest",
-      "number": 889,
-      "title": "Add seperate config for predict batch size and train batch size.",
-      "url": "https://github.com/weecology/DeepForest/issues/889",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-09-06T15:30:53Z",
-      "comments": 5,
-      "assignees": [],
-      "score": 93
-    },
-    {
       "repo": "processing/p5.js",
       "number": 7548,
       "title": "noSmooth() breaks positioned WEBGL canvas",
@@ -287,6 +274,20 @@
       "score": 90
     },
     {
+      "repo": "weecology/DeepForest",
+      "number": 318,
+      "title": "Model should be less sensitive to resolution",
+      "url": "https://github.com/weecology/DeepForest/issues/318",
+      "labels": [
+        "help wanted",
+        "Ideas for Machine Learning!"
+      ],
+      "updated_at": "2026-12-06T18:49:23Z",
+      "comments": 7,
+      "assignees": [],
+      "score": 90
+    },
+    {
       "repo": "OSGeo/grass",
       "number": 1505,
       "title": "[Feat] Option to sort points with r.out.xyz",
@@ -371,21 +372,6 @@
     },
     {
       "repo": "processing/p5.js",
-      "number": 6369,
-      "title": "WebGL Error Triggered by `noSmooth()` Invocation Between Framebuffer Creation and Drawing on Framebuffer",
-      "url": "https://github.com/processing/p5.js/issues/6369",
-      "labels": [
-        "Bug",
-        "Help Wanted",
-        "Area:WebGL"
-      ],
-      "updated_at": "2026-06-09T10:03:47Z",
-      "comments": 2,
-      "assignees": [],
-      "score": 85
-    },
-    {
-      "repo": "processing/p5.js",
       "number": 7745,
       "title": "[p5.js 2.0 Beta Bug Report]: Document difference between textWidth and fontWidth with respect to whitespace",
       "url": "https://github.com/processing/p5.js/issues/7745",
@@ -414,8 +400,8 @@
         "good first issue",
         "support_request"
       ],
-      "updated_at": "2026-11-14T18:31:45Z",
-      "comments": 4,
+      "updated_at": "2026-12-05T14:03:02Z",
+      "comments": 6,
       "assignees": [
         "PrashantTakale369"
       ],
@@ -506,8 +492,8 @@
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-12-01T03:36:16Z",
-      "comments": 2,
+      "updated_at": "2026-12-05T03:34:43Z",
+      "comments": 3,
       "assignees": [
         "bw4sz"
       ],
@@ -682,6 +668,21 @@
       "score": 79
     },
     {
+      "repo": "weecology/DeepForest",
+      "number": 889,
+      "title": "Add seperate config for predict batch size and train batch size.",
+      "url": "https://github.com/weecology/DeepForest/issues/889",
+      "labels": [
+        "good first issue"
+      ],
+      "updated_at": "2026-12-07T04:19:39Z",
+      "comments": 5,
+      "assignees": [
+        "henrykironde"
+      ],
+      "score": 79
+    },
+    {
       "repo": "OSGeo/grass",
       "number": 3449,
       "title": "[Help-needed] Properly handle pyc files in makefiles",
@@ -727,6 +728,39 @@
       "score": 78
     },
     {
+      "repo": "processing/p5.js",
+      "number": 6369,
+      "title": "WebGL Error Triggered by `noSmooth()` Invocation Between Framebuffer Creation and Drawing on Framebuffer",
+      "url": "https://github.com/processing/p5.js/issues/6369",
+      "labels": [
+        "Bug",
+        "Help Wanted",
+        "Area:WebGL"
+      ],
+      "updated_at": "2026-06-09T10:03:47Z",
+      "comments": 2,
+      "assignees": [],
+      "score": 78
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 20879,
+      "title": "[Bug]: OpenVINO produced inconsistent inference results with ONNX",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/20879",
+      "labels": [
+        "bug",
+        "good first issue",
+        "ONNX",
+        "category: ONNX FE"
+      ],
+      "updated_at": "2026-12-06T05:03:46Z",
+      "comments": 16,
+      "assignees": [
+        "SanjithSK29"
+      ],
+      "score": 77
+    },
+    {
       "repo": "openvinotoolkit/openvino",
       "number": 21177,
       "title": "[Bug]: Cannot get length of dynamic dimension",
@@ -745,48 +779,16 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 23549,
-      "title": "[Good First Issue]: [OP CONFORMANCE][TEMPLATE] 2 broadcast tests are failed in op conformance",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/23549",
-      "labels": [
-        "good first issue",
-        "conformance",
-        "no_stale"
-      ],
-      "updated_at": "2026-11-03T10:00:38Z",
-      "comments": 17,
-      "assignees": [
-        "GitMilind26"
-      ],
-      "score": 77
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
       "number": 39327,
       "title": "[Bug]: [CPU] CompiledModel::release_memory() keeps the Loop DynamicBuffer, the oneDNN scratchpad and StridedSlice index buffers sized by an earlier large input",
       "url": "https://github.com/openvinotoolkit/openvino/issues/39327",
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-11-11T21:43:53Z",
-      "comments": 11,
+      "updated_at": "2026-12-05T08:45:51Z",
+      "comments": 13,
       "assignees": [
         "yahia317"
-      ],
-      "score": 77
-    },
-    {
-      "repo": "weecology/DeepForest",
-      "number": 999,
-      "title": "Fix 'Working with deepforest data' docs page",
-      "url": "https://github.com/weecology/DeepForest/issues/999",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-12-03T19:58:58Z",
-      "comments": 12,
-      "assignees": [
-        "ozrehan"
       ],
       "score": 77
     },
@@ -940,20 +942,6 @@
       "score": 74
     },
     {
-      "repo": "weecology/DeepForest",
-      "number": 318,
-      "title": "Model should be less sensitive to resolution",
-      "url": "https://github.com/weecology/DeepForest/issues/318",
-      "labels": [
-        "help wanted",
-        "Ideas for Machine Learning!"
-      ],
-      "updated_at": "2025-07-03T17:01:30Z",
-      "comments": 6,
-      "assignees": [],
-      "score": 74
-    },
-    {
       "repo": "openvinotoolkit/openvino",
       "number": 20872,
       "title": "[Bug]: inconsistent inference results between OpenVINO and ONNX",
@@ -972,18 +960,18 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 21175,
-      "title": "[Bug]: Dimension of data input shape along 'axis': 7 must be evenly divisible by 'num_splits' attribute value: 4",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/21175",
+      "number": 23549,
+      "title": "[Good First Issue]: [OP CONFORMANCE][TEMPLATE] 2 broadcast tests are failed in op conformance",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/23549",
       "labels": [
         "good first issue",
-        "support_request",
-        "category: ONNX FE"
+        "conformance",
+        "no_stale"
       ],
-      "updated_at": "2026-10-12T18:33:00Z",
-      "comments": 19,
+      "updated_at": "2026-11-03T10:00:38Z",
+      "comments": 17,
       "assignees": [
-        "geeky33"
+        "GitMilind26"
       ],
       "score": 73
     },
@@ -1000,23 +988,6 @@
       "updated_at": "2026-05-08T01:54:51Z",
       "comments": 37,
       "assignees": [],
-      "score": 72
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 17502,
-      "title": "Contributions Welcome",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/17502",
-      "labels": [
-        "good first issue",
-        "no_stale"
-      ],
-      "updated_at": "2026-11-03T19:05:33Z",
-      "comments": 16,
-      "assignees": [
-        "p-wysocki",
-        "kireeti-ai"
-      ],
       "score": 72
     },
     {
@@ -1061,8 +1032,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-11-30T15:43:06Z",
-      "comments": 78,
+      "updated_at": "2026-12-07T04:58:43Z",
+      "comments": 83,
       "assignees": [
         "kkm121"
       ],
@@ -1077,8 +1048,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-01T17:37:08Z",
-      "comments": 46,
+      "updated_at": "2026-12-05T14:02:38Z",
+      "comments": 48,
       "assignees": [
         "ktk-07"
       ],
@@ -1240,6 +1211,23 @@
       "comments": 0,
       "assignees": [],
       "score": 71
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 17502,
+      "title": "Contributions Welcome",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/17502",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-11-03T19:05:33Z",
+      "comments": 16,
+      "assignees": [
+        "p-wysocki",
+        "kireeti-ai"
+      ],
+      "score": 68
     },
     {
       "repo": "openvinotoolkit/openvino",
@@ -1537,21 +1525,6 @@
       "score": 67
     },
     {
-      "repo": "weecology/DeepForest",
-      "number": 370,
-      "title": "No background class",
-      "url": "https://github.com/weecology/DeepForest/issues/370",
-      "labels": [
-        "help wanted",
-        "question",
-        "Performance"
-      ],
-      "updated_at": "2025-07-03T17:11:43Z",
-      "comments": 11,
-      "assignees": [],
-      "score": 67
-    },
-    {
       "repo": "OSGeo/grass",
       "number": 415,
       "title": "[Bug] v.edit option=break does not work as expected",
@@ -1563,6 +1536,23 @@
       "comments": 3,
       "assignees": [
         "landam"
+      ],
+      "score": 65
+    },
+    {
+      "repo": "weecology/DeepForest",
+      "number": 370,
+      "title": "No background class",
+      "url": "https://github.com/weecology/DeepForest/issues/370",
+      "labels": [
+        "help wanted",
+        "question",
+        "Performance"
+      ],
+      "updated_at": "2026-12-05T07:58:54Z",
+      "comments": 18,
+      "assignees": [
+        "Paapiverma"
       ],
       "score": 65
     },
