@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:59:26+00:00",
+  "generated_at": "2026-12-08T13:38:21+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -286,6 +286,22 @@
       "comments": 7,
       "assignees": [],
       "score": 90
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 8771,
+      "title": "textAscent() and textDescent() broken if textSize > 200",
+      "url": "https://github.com/processing/p5.js/issues/8771",
+      "labels": [
+        "Documentation",
+        "Area:Typography",
+        "Help Wanted",
+        "Required for p5v1 Freeze"
+      ],
+      "updated_at": "2026-12-07T18:29:47Z",
+      "comments": 16,
+      "assignees": [],
+      "score": 89
     },
     {
       "repo": "OSGeo/grass",
@@ -582,22 +598,6 @@
       "score": 81
     },
     {
-      "repo": "processing/p5.js",
-      "number": 8771,
-      "title": "textAscent() and textDescent() broken if textSize > 200",
-      "url": "https://github.com/processing/p5.js/issues/8771",
-      "labels": [
-        "Documentation",
-        "Area:Typography",
-        "Help Wanted",
-        "Required for p5v1 Freeze"
-      ],
-      "updated_at": "2026-07-18T09:06:42Z",
-      "comments": 15,
-      "assignees": [],
-      "score": 80
-    },
-    {
       "repo": "openvinotoolkit/openvino",
       "number": 29689,
       "title": "[Good First Issue]: Support torch.nn.functional.affine_grid() in exported PyTorch models",
@@ -772,6 +772,23 @@
       ],
       "updated_at": "2026-12-01T09:03:39Z",
       "comments": 41,
+      "assignees": [
+        "Rahuldrabit"
+      ],
+      "score": 77
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 21615,
+      "title": "[Bug]: Port for tensor name x was not found",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/21615",
+      "labels": [
+        "good first issue",
+        "support_request",
+        "category: ONNX FE"
+      ],
+      "updated_at": "2026-12-08T06:52:41Z",
+      "comments": 13,
       "assignees": [
         "Rahuldrabit"
       ],
@@ -1032,8 +1049,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-07T04:58:43Z",
-      "comments": 83,
+      "updated_at": "2026-12-08T04:05:46Z",
+      "comments": 85,
       "assignees": [
         "kkm121"
       ],
@@ -1294,22 +1311,6 @@
       "comments": 18,
       "assignees": [
         "corepacket"
-      ],
-      "score": 68
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 23069,
-      "title": "[Good First Issue]: Possible Conditional Compilation Optimization for type_to_fuse_map",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/23069",
-      "labels": [
-        "good first issue",
-        "no_stale"
-      ],
-      "updated_at": "2026-10-13T14:14:25Z",
-      "comments": 27,
-      "assignees": [
-        "Nishant-ZFYII"
       ],
       "score": 68
     },
