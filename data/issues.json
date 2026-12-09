@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:38:21+00:00",
+  "generated_at": "2026-12-09T15:23:27+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -126,21 +126,6 @@
       "score": 94
     },
     {
-      "repo": "OSGeo/grass",
-      "number": 3252,
-      "title": "[Bug] r.import with e flag behaves unexpected, when no reprojection required",
-      "url": "https://github.com/OSGeo/grass/issues/3252",
-      "labels": [
-        "bug",
-        "good first issue",
-        "Python"
-      ],
-      "updated_at": "2026-06-11T10:28:44Z",
-      "comments": 4,
-      "assignees": [],
-      "score": 93
-    },
-    {
       "repo": "weecology/DeepForest",
       "number": 404,
       "title": "Profile the predict_tile method.",
@@ -224,21 +209,6 @@
       ],
       "updated_at": "2026-10-11T10:51:32Z",
       "comments": 2,
-      "assignees": [],
-      "score": 90
-    },
-    {
-      "repo": "gnuradio/gnuradio",
-      "number": 6441,
-      "title": "Detect when modtool needs pygccxml and doesn't have it",
-      "url": "https://github.com/gnuradio/gnuradio/issues/6441",
-      "labels": [
-        "Feature Request",
-        "good first issue",
-        "modtool"
-      ],
-      "updated_at": "2026-11-08T02:54:36Z",
-      "comments": 6,
       "assignees": [],
       "score": 90
     },
@@ -354,6 +324,21 @@
       "score": 86
     },
     {
+      "repo": "OSGeo/grass",
+      "number": 3252,
+      "title": "[Bug] r.import with e flag behaves unexpected, when no reprojection required",
+      "url": "https://github.com/OSGeo/grass/issues/3252",
+      "labels": [
+        "bug",
+        "good first issue",
+        "Python"
+      ],
+      "updated_at": "2026-06-11T10:28:44Z",
+      "comments": 4,
+      "assignees": [],
+      "score": 86
+    },
+    {
       "repo": "gnuradio/gnuradio",
       "number": 1668,
       "title": "Add convenience wrapper for firdes_window to GRC",
@@ -366,6 +351,21 @@
       ],
       "updated_at": "2026-10-09T16:58:25Z",
       "comments": 5,
+      "assignees": [],
+      "score": 86
+    },
+    {
+      "repo": "gnuradio/gnuradio",
+      "number": 6441,
+      "title": "Detect when modtool needs pygccxml and doesn't have it",
+      "url": "https://github.com/gnuradio/gnuradio/issues/6441",
+      "labels": [
+        "Feature Request",
+        "good first issue",
+        "modtool"
+      ],
+      "updated_at": "2026-11-08T02:54:36Z",
+      "comments": 6,
       "assignees": [],
       "score": 86
     },
@@ -559,24 +559,6 @@
       ],
       "updated_at": "2026-06-20T03:43:23Z",
       "comments": 8,
-      "assignees": [],
-      "score": 81
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 7313,
-      "title": "Add Gradients for Fill and Strokes",
-      "url": "https://github.com/processing/p5.js/issues/7313",
-      "labels": [
-        "Discussion",
-        "Area:Color",
-        "Feature Request",
-        "Area:Core",
-        "Help Wanted",
-        "Technical Initiative"
-      ],
-      "updated_at": "2026-06-10T23:43:32Z",
-      "comments": 7,
       "assignees": [],
       "score": 81
     },
@@ -889,6 +871,24 @@
     },
     {
       "repo": "processing/p5.js",
+      "number": 7313,
+      "title": "Add Gradients for Fill and Strokes",
+      "url": "https://github.com/processing/p5.js/issues/7313",
+      "labels": [
+        "Discussion",
+        "Area:Color",
+        "Feature Request",
+        "Area:Core",
+        "Help Wanted",
+        "Technical Initiative"
+      ],
+      "updated_at": "2026-06-10T23:43:32Z",
+      "comments": 7,
+      "assignees": [],
+      "score": 74
+    },
+    {
+      "repo": "processing/p5.js",
       "number": 8097,
       "title": "new getCamera function for V1 & V2",
       "url": "https://github.com/processing/p5.js/issues/8097",
@@ -1049,8 +1049,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-08T04:05:46Z",
-      "comments": 85,
+      "updated_at": "2026-12-09T14:31:40Z",
+      "comments": 86,
       "assignees": [
         "kkm121"
       ],
@@ -1645,7 +1645,7 @@
       "assignees": [
         "davepagurek"
       ],
-      "score": 56
+      "score": 49
     },
     {
       "repo": "gnuradio/gnuradio",
