@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:23:27+00:00",
+  "generated_at": "2026-12-10T17:18:01+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -72,6 +72,20 @@
     },
     {
       "repo": "weecology/DeepForest",
+      "number": 797,
+      "title": "main.deepforest.predict_file should be able to take in a dataframe, not just a csv file. ",
+      "url": "https://github.com/weecology/DeepForest/issues/797",
+      "labels": [
+        "good first issue",
+        "API"
+      ],
+      "updated_at": "2026-12-10T03:33:13Z",
+      "comments": 8,
+      "assignees": [],
+      "score": 97
+    },
+    {
+      "repo": "weecology/DeepForest",
       "number": 937,
       "title": "Implement suggestions from huggingface",
       "url": "https://github.com/weecology/DeepForest/issues/937",
@@ -135,20 +149,6 @@
       ],
       "updated_at": "2026-10-13T11:11:21Z",
       "comments": 9,
-      "assignees": [],
-      "score": 93
-    },
-    {
-      "repo": "weecology/DeepForest",
-      "number": 797,
-      "title": "main.deepforest.predict_file should be able to take in a dataframe, not just a csv file. ",
-      "url": "https://github.com/weecology/DeepForest/issues/797",
-      "labels": [
-        "good first issue",
-        "API"
-      ],
-      "updated_at": "2026-10-14T19:54:48Z",
-      "comments": 7,
       "assignees": [],
       "score": 93
     },
@@ -227,6 +227,24 @@
       ],
       "updated_at": "2026-10-21T19:31:02Z",
       "comments": 13,
+      "assignees": [],
+      "score": 90
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 7313,
+      "title": "Add Gradients for Fill and Strokes",
+      "url": "https://github.com/processing/p5.js/issues/7313",
+      "labels": [
+        "Discussion",
+        "Area:Color",
+        "Feature Request",
+        "Area:Core",
+        "Help Wanted",
+        "Technical Initiative"
+      ],
+      "updated_at": "2026-12-10T06:23:36Z",
+      "comments": 9,
       "assignees": [],
       "score": 90
     },
@@ -793,6 +811,23 @@
     },
     {
       "repo": "processing/p5.js",
+      "number": 7700,
+      "title": "Add a way to clean up image texture resources in WebGL",
+      "url": "https://github.com/processing/p5.js/issues/7700",
+      "labels": [
+        "Feature Request",
+        "Help Wanted",
+        "Area:WebGL"
+      ],
+      "updated_at": "2026-12-10T16:12:50Z",
+      "comments": 3,
+      "assignees": [
+        "kumarbisen"
+      ],
+      "score": 76
+    },
+    {
+      "repo": "processing/p5.js",
       "number": 8847,
       "title": "[p5.js 2.0+ Question]: Stroke Scaling is Different in p5 WebGL and WebGPU",
       "url": "https://github.com/processing/p5.js/issues/8847",
@@ -866,24 +901,6 @@
       ],
       "updated_at": "2025-03-09T15:35:02Z",
       "comments": 5,
-      "assignees": [],
-      "score": 74
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 7313,
-      "title": "Add Gradients for Fill and Strokes",
-      "url": "https://github.com/processing/p5.js/issues/7313",
-      "labels": [
-        "Discussion",
-        "Area:Color",
-        "Feature Request",
-        "Area:Core",
-        "Help Wanted",
-        "Technical Initiative"
-      ],
-      "updated_at": "2026-06-10T23:43:32Z",
-      "comments": 7,
       "assignees": [],
       "score": 74
     },
@@ -1507,21 +1524,6 @@
       ],
       "updated_at": "2025-12-24T17:40:24Z",
       "comments": 6,
-      "assignees": [],
-      "score": 67
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 7737,
-      "title": "Support for Top-Level Global Mode",
-      "url": "https://github.com/processing/p5.js/issues/7737",
-      "labels": [
-        "Feature Request",
-        "Area:Core",
-        "Help Wanted"
-      ],
-      "updated_at": "2026-06-01T14:08:38Z",
-      "comments": 35,
       "assignees": [],
       "score": 67
     },
