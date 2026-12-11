@@ -1,26 +1,10 @@
 {
-  "generated_at": "2026-12-10T17:18:01+00:00",
+  "generated_at": "2026-12-11T18:36:32+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
   "errors": [],
   "issues": [
-    {
-      "repo": "OSGeo/grass",
-      "number": 2512,
-      "title": "r.proj: Add unit tests",
-      "url": "https://github.com/OSGeo/grass/issues/2512",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "CI",
-        "Python"
-      ],
-      "updated_at": "2026-11-09T23:16:29Z",
-      "comments": 9,
-      "assignees": [],
-      "score": 100
-    },
     {
       "repo": "processing/p5.js",
       "number": 7820,
@@ -52,6 +36,22 @@
       "comments": 6,
       "assignees": [],
       "score": 100
+    },
+    {
+      "repo": "OSGeo/grass",
+      "number": 2512,
+      "title": "r.proj: Add unit tests",
+      "url": "https://github.com/OSGeo/grass/issues/2512",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "CI",
+        "Python"
+      ],
+      "updated_at": "2026-11-09T23:16:29Z",
+      "comments": 9,
+      "assignees": [],
+      "score": 98
     },
     {
       "repo": "gnuradio/gnuradio",
@@ -475,6 +475,21 @@
       "score": 84
     },
     {
+      "repo": "gnuradio/gnuradio",
+      "number": 2297,
+      "title": "Add C++ generation support in GRC to all blocks",
+      "url": "https://github.com/gnuradio/gnuradio/issues/2297",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "C++ Generation"
+      ],
+      "updated_at": "2026-12-11T18:31:54Z",
+      "comments": 16,
+      "assignees": [],
+      "score": 83
+    },
+    {
       "repo": "openvinotoolkit/openvino",
       "number": 40296,
       "title": "[CPU] Avoid redundant shape inference in BatchToSpace and SpaceToBatch when attribute inputs are constant",
@@ -811,6 +826,23 @@
     },
     {
       "repo": "processing/p5.js",
+      "number": 8843,
+      "title": "[p5.js 2.0+ Bug Report]: Color String Representation Is Incorrect",
+      "url": "https://github.com/processing/p5.js/issues/8843",
+      "labels": [
+        "Area:Color",
+        "Help Wanted",
+        "p5.js 2.0+"
+      ],
+      "updated_at": "2026-12-11T15:30:49Z",
+      "comments": 10,
+      "assignees": [
+        "noqokhxnh"
+      ],
+      "score": 77
+    },
+    {
+      "repo": "processing/p5.js",
       "number": 7700,
       "title": "Add a way to clean up image texture resources in WebGL",
       "url": "https://github.com/processing/p5.js/issues/7700",
@@ -1026,23 +1058,6 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 23074,
-      "title": "[Good First Issue]: Include HW plugin properties in supported_properties in BATCH Plugin",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/23074",
-      "labels": [
-        "good first issue",
-        "Stale",
-        "no_stale"
-      ],
-      "updated_at": "2026-12-03T00:33:05Z",
-      "comments": 29,
-      "assignees": [
-        "Danchi-1"
-      ],
-      "score": 72
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
       "number": 29685,
       "title": "[Good First Issue]: Support torch.sparse.mm() with dense inputs in exported PyTorch models",
       "url": "https://github.com/openvinotoolkit/openvino/issues/29685",
@@ -1086,22 +1101,6 @@
       "comments": 48,
       "assignees": [
         "ktk-07"
-      ],
-      "score": 72
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 29713,
-      "title": "[Good First Issue]: Support aten::reverse",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/29713",
-      "labels": [
-        "good first issue",
-        "no_stale"
-      ],
-      "updated_at": "2026-11-09T21:29:31Z",
-      "comments": 14,
-      "assignees": [
-        "Ahmed-Zahran02"
       ],
       "score": 72
     },
@@ -1333,6 +1332,22 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
+      "number": 23069,
+      "title": "[Good First Issue]: Possible Conditional Compilation Optimization for type_to_fuse_map",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/23069",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-10-13T14:14:25Z",
+      "comments": 27,
+      "assignees": [
+        "Nishant-ZFYII"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
       "number": 24996,
       "title": "[Good First Issue]: Extend `PrePostProcessor` module with `Clamp`",
       "url": "https://github.com/openvinotoolkit/openvino/issues/24996",
@@ -1361,6 +1376,22 @@
       "comments": 37,
       "assignees": [
         "Advait2912"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 29713,
+      "title": "[Good First Issue]: Support aten::reverse",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/29713",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-11-09T21:29:31Z",
+      "comments": 14,
+      "assignees": [
+        "Ahmed-Zahran02"
       ],
       "score": 68
     },
@@ -1395,23 +1426,6 @@
       "comments": 22,
       "assignees": [
         "corepacket"
-      ],
-      "score": 68
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8843,
-      "title": "[p5.js 2.0+ Bug Report]: Color String Representation Is Incorrect",
-      "url": "https://github.com/processing/p5.js/issues/8843",
-      "labels": [
-        "Area:Color",
-        "Help Wanted",
-        "p5.js 2.0+"
-      ],
-      "updated_at": "2026-08-14T12:45:52Z",
-      "comments": 8,
-      "assignees": [
-        "noqokhxnh"
       ],
       "score": 68
     },
@@ -1476,21 +1490,6 @@
       ],
       "updated_at": "2025-12-27T05:29:00Z",
       "comments": 20,
-      "assignees": [],
-      "score": 67
-    },
-    {
-      "repo": "gnuradio/gnuradio",
-      "number": 2297,
-      "title": "Add C++ generation support in GRC to all blocks",
-      "url": "https://github.com/gnuradio/gnuradio/issues/2297",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "C++ Generation"
-      ],
-      "updated_at": "2023-12-22T15:40:00Z",
-      "comments": 15,
       "assignees": [],
       "score": 67
     },
