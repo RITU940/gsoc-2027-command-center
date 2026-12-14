@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:36:32+00:00",
+  "generated_at": "2026-12-14T17:56:32+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -86,19 +86,6 @@
     },
     {
       "repo": "weecology/DeepForest",
-      "number": 937,
-      "title": "Implement suggestions from huggingface",
-      "url": "https://github.com/weecology/DeepForest/issues/937",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-11-13T16:06:07Z",
-      "comments": 6,
-      "assignees": [],
-      "score": 97
-    },
-    {
-      "repo": "weecology/DeepForest",
       "number": 1274,
       "title": "PadIfNeeded augmentation is poorly named. It crops as well as pads.",
       "url": "https://github.com/weecology/DeepForest/issues/1274",
@@ -109,6 +96,21 @@
       "comments": 7,
       "assignees": [],
       "score": 97
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 8103,
+      "title": "[p5.js 2.0 Bug Report]: textToContours() results are browser dependent",
+      "url": "https://github.com/processing/p5.js/issues/8103",
+      "labels": [
+        "Area:Typography",
+        "Help Wanted",
+        "p5.js 2.0+"
+      ],
+      "updated_at": "2026-12-13T21:54:02Z",
+      "comments": 8,
+      "assignees": [],
+      "score": 95
     },
     {
       "repo": "processing/p5.js",
@@ -141,14 +143,14 @@
     },
     {
       "repo": "weecology/DeepForest",
-      "number": 404,
-      "title": "Profile the predict_tile method.",
-      "url": "https://github.com/weecology/DeepForest/issues/404",
+      "number": 937,
+      "title": "Implement suggestions from huggingface",
+      "url": "https://github.com/weecology/DeepForest/issues/937",
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-10-13T11:11:21Z",
-      "comments": 9,
+      "updated_at": "2026-11-13T16:06:07Z",
+      "comments": 6,
       "assignees": [],
       "score": 93
     },
@@ -243,8 +245,8 @@
         "Help Wanted",
         "Technical Initiative"
       ],
-      "updated_at": "2026-12-10T06:23:36Z",
-      "comments": 9,
+      "updated_at": "2026-12-13T08:57:06Z",
+      "comments": 10,
       "assignees": [],
       "score": 90
     },
@@ -434,8 +436,8 @@
         "good first issue",
         "support_request"
       ],
-      "updated_at": "2026-12-05T14:03:02Z",
-      "comments": 6,
+      "updated_at": "2026-12-13T15:15:21Z",
+      "comments": 10,
       "assignees": [
         "PrashantTakale369"
       ],
@@ -484,24 +486,9 @@
         "enhancement",
         "C++ Generation"
       ],
-      "updated_at": "2026-12-11T18:31:54Z",
-      "comments": 16,
+      "updated_at": "2026-12-13T06:40:52Z",
+      "comments": 17,
       "assignees": [],
-      "score": 83
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 40296,
-      "title": "[CPU] Avoid redundant shape inference in BatchToSpace and SpaceToBatch when attribute inputs are constant",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/40296",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-11-25T16:16:42Z",
-      "comments": 3,
-      "assignees": [
-        "muntasir-396"
-      ],
       "score": 83
     },
     {
@@ -531,21 +518,6 @@
       "updated_at": "2023-03-05T15:40:11Z",
       "comments": 2,
       "assignees": [],
-      "score": 83
-    },
-    {
-      "repo": "weecology/DeepForest",
-      "number": 997,
-      "title": "Improve deepforest.utilities.read_file for reading a .shp that doesn't have a image_path column",
-      "url": "https://github.com/weecology/DeepForest/issues/997",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-12-05T03:34:43Z",
-      "comments": 3,
-      "assignees": [
-        "bw4sz"
-      ],
       "score": 83
     },
     {
@@ -629,6 +601,21 @@
       "score": 79
     },
     {
+      "repo": "openvinotoolkit/openvino",
+      "number": 40296,
+      "title": "[CPU] Avoid redundant shape inference in BatchToSpace and SpaceToBatch when attribute inputs are constant",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/40296",
+      "labels": [
+        "good first issue"
+      ],
+      "updated_at": "2026-12-13T15:15:30Z",
+      "comments": 7,
+      "assignees": [
+        "muntasir-396"
+      ],
+      "score": 79
+    },
+    {
       "repo": "processing/p5.js",
       "number": 6152,
       "title": "noiseMode(SIMPLEX) add-on library",
@@ -684,6 +671,21 @@
     },
     {
       "repo": "weecology/DeepForest",
+      "number": 404,
+      "title": "Profile the predict_tile method.",
+      "url": "https://github.com/weecology/DeepForest/issues/404",
+      "labels": [
+        "good first issue"
+      ],
+      "updated_at": "2026-12-12T05:53:10Z",
+      "comments": 9,
+      "assignees": [
+        "henrykironde"
+      ],
+      "score": 79
+    },
+    {
+      "repo": "weecology/DeepForest",
       "number": 889,
       "title": "Add seperate config for predict batch size and train batch size.",
       "url": "https://github.com/weecology/DeepForest/issues/889",
@@ -694,6 +696,21 @@
       "comments": 5,
       "assignees": [
         "henrykironde"
+      ],
+      "score": 79
+    },
+    {
+      "repo": "weecology/DeepForest",
+      "number": 997,
+      "title": "Improve deepforest.utilities.read_file for reading a .shp that doesn't have a image_path column",
+      "url": "https://github.com/weecology/DeepForest/issues/997",
+      "labels": [
+        "good first issue"
+      ],
+      "updated_at": "2026-12-13T03:36:27Z",
+      "comments": 4,
+      "assignees": [
+        "bw4sz"
       ],
       "score": 79
     },
@@ -817,8 +834,8 @@
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-12-05T08:45:51Z",
-      "comments": 13,
+      "updated_at": "2026-12-13T15:14:03Z",
+      "comments": 15,
       "assignees": [
         "yahia317"
       ],
@@ -840,23 +857,6 @@
         "noqokhxnh"
       ],
       "score": 77
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 7700,
-      "title": "Add a way to clean up image texture resources in WebGL",
-      "url": "https://github.com/processing/p5.js/issues/7700",
-      "labels": [
-        "Feature Request",
-        "Help Wanted",
-        "Area:WebGL"
-      ],
-      "updated_at": "2026-12-10T16:12:50Z",
-      "comments": 3,
-      "assignees": [
-        "kumarbisen"
-      ],
-      "score": 76
     },
     {
       "repo": "processing/p5.js",
@@ -1081,8 +1081,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-09T14:31:40Z",
-      "comments": 86,
+      "updated_at": "2026-12-14T11:17:53Z",
+      "comments": 88,
       "assignees": [
         "kkm121"
       ],
@@ -1097,8 +1097,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-05T14:02:38Z",
-      "comments": 48,
+      "updated_at": "2026-12-14T11:17:30Z",
+      "comments": 52,
       "assignees": [
         "ktk-07"
       ],
@@ -1138,6 +1138,23 @@
     },
     {
       "repo": "processing/p5.js",
+      "number": 7700,
+      "title": "Add a way to clean up image texture resources in WebGL",
+      "url": "https://github.com/processing/p5.js/issues/7700",
+      "labels": [
+        "Feature Request",
+        "Help Wanted",
+        "Area:WebGL"
+      ],
+      "updated_at": "2026-12-13T10:45:01Z",
+      "comments": 4,
+      "assignees": [
+        "kumarbisen"
+      ],
+      "score": 72
+    },
+    {
+      "repo": "processing/p5.js",
       "number": 7968,
       "title": "[p5.js 2.0 Bug Report]: p5 reference error for p5.MediaElement",
       "url": "https://github.com/processing/p5.js/issues/7968",
@@ -1152,21 +1169,6 @@
       "assignees": [
         "Homaid"
       ],
-      "score": 72
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8274,
-      "title": "[p5.js 2.0 Bug Report]: That one font test is flaky",
-      "url": "https://github.com/processing/p5.js/issues/8274",
-      "labels": [
-        "Area:Typography",
-        "Help Wanted",
-        "p5.js 2.0+"
-      ],
-      "updated_at": "2026-06-02T15:43:19Z",
-      "comments": 27,
-      "assignees": [],
       "score": 72
     },
     {
@@ -1430,19 +1432,6 @@
       "score": 68
     },
     {
-      "repo": "weecology/DeepForest",
-      "number": 646,
-      "title": "`predict_tile()` output is incorrect when multiple GPUs are present",
-      "url": "https://github.com/weecology/DeepForest/issues/646",
-      "labels": [
-        "help wanted"
-      ],
-      "updated_at": "2025-01-16T15:13:49Z",
-      "comments": 1,
-      "assignees": [],
-      "score": 68
-    },
-    {
       "repo": "OSGeo/grass",
       "number": 890,
       "title": "[Feat] Support BROWSER environmental variable",
@@ -1527,6 +1516,21 @@
       "score": 67
     },
     {
+      "repo": "weecology/DeepForest",
+      "number": 646,
+      "title": "`predict_tile()` output is incorrect when multiple GPUs are present",
+      "url": "https://github.com/weecology/DeepForest/issues/646",
+      "labels": [
+        "help wanted"
+      ],
+      "updated_at": "2026-12-12T05:52:23Z",
+      "comments": 2,
+      "assignees": [
+        "henrykironde"
+      ],
+      "score": 66
+    },
+    {
       "repo": "OSGeo/grass",
       "number": 415,
       "title": "[Bug] v.edit option=break does not work as expected",
@@ -1551,8 +1555,8 @@
         "question",
         "Performance"
       ],
-      "updated_at": "2026-12-05T07:58:54Z",
-      "comments": 18,
+      "updated_at": "2026-12-12T12:12:36Z",
+      "comments": 19,
       "assignees": [
         "Paapiverma"
       ],
@@ -1573,24 +1577,6 @@
       "comments": 5,
       "assignees": [
         "xinranyu-yuki"
-      ],
-      "score": 63
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8218,
-      "title": "[2.x] Update handling of different dimensions in `rotate()` method of `p5.Vector`",
-      "url": "https://github.com/processing/p5.js/issues/8218",
-      "labels": [
-        "Area:Math",
-        "Help Wanted",
-        "p5.js 2.0+",
-        "Community Input Needed"
-      ],
-      "updated_at": "2026-06-16T15:28:11Z",
-      "comments": 5,
-      "assignees": [
-        "Ayaan005-sudo"
       ],
       "score": 63
     },
@@ -1627,6 +1613,24 @@
         "wenzeslaus"
       ],
       "score": 60
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 8218,
+      "title": "[2.x] Update handling of different dimensions in `rotate()` method of `p5.Vector`",
+      "url": "https://github.com/processing/p5.js/issues/8218",
+      "labels": [
+        "Area:Math",
+        "Help Wanted",
+        "p5.js 2.0+",
+        "Community Input Needed"
+      ],
+      "updated_at": "2026-06-16T15:28:11Z",
+      "comments": 5,
+      "assignees": [
+        "Ayaan005-sudo"
+      ],
+      "score": 56
     },
     {
       "repo": "processing/p5.js",
