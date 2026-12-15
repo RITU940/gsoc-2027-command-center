@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:56:32+00:00",
+  "generated_at": "2026-12-15T22:02:40+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -38,22 +38,6 @@
       "score": 100
     },
     {
-      "repo": "OSGeo/grass",
-      "number": 2512,
-      "title": "r.proj: Add unit tests",
-      "url": "https://github.com/OSGeo/grass/issues/2512",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "CI",
-        "Python"
-      ],
-      "updated_at": "2026-11-09T23:16:29Z",
-      "comments": 9,
-      "assignees": [],
-      "score": 98
-    },
-    {
       "repo": "gnuradio/gnuradio",
       "number": 5672,
       "title": "Add option to display grid in GRC canvas",
@@ -79,8 +63,8 @@
         "good first issue",
         "API"
       ],
-      "updated_at": "2026-12-10T03:33:13Z",
-      "comments": 8,
+      "updated_at": "2026-12-15T03:57:55Z",
+      "comments": 10,
       "assignees": [],
       "score": 97
     },
@@ -96,6 +80,21 @@
       "comments": 7,
       "assignees": [],
       "score": 97
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 39340,
+      "title": "[Bug]:[GPU] IncreasePositionIdsPrecision does not cover YaRN RoPE: rotary angles stay fp16, wrong outputs at long positions",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/39340",
+      "labels": [
+        "bug",
+        "good first issue",
+        "support_request"
+      ],
+      "updated_at": "2026-12-15T11:01:57Z",
+      "comments": 2,
+      "assignees": [],
+      "score": 96
     },
     {
       "repo": "processing/p5.js",
@@ -508,6 +507,26 @@
       "score": 83
     },
     {
+      "repo": "processing/p5.js",
+      "number": 8215,
+      "title": "[2.x] Fix dimensional quirk in the `setHeading()` method of `p5.Vector`",
+      "url": "https://github.com/processing/p5.js/issues/8215",
+      "labels": [
+        "Bug",
+        "Area:Math",
+        "Help Wanted",
+        "Good First Issue",
+        "p5.js 2.0+",
+        "Community Input Needed"
+      ],
+      "updated_at": "2026-12-15T05:23:33Z",
+      "comments": 12,
+      "assignees": [
+        "reshma045"
+      ],
+      "score": 83
+    },
+    {
       "repo": "weecology/DeepForest",
       "number": 319,
       "title": "Documentation and functions should be more inclusive to other languages",
@@ -629,26 +648,6 @@
       "updated_at": "2026-09-22T20:38:30Z",
       "comments": 20,
       "assignees": [],
-      "score": 79
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8215,
-      "title": "[2.x] Fix dimensional quirk in the `setHeading()` method of `p5.Vector`",
-      "url": "https://github.com/processing/p5.js/issues/8215",
-      "labels": [
-        "Bug",
-        "Area:Math",
-        "Help Wanted",
-        "Good First Issue",
-        "p5.js 2.0+",
-        "Community Input Needed"
-      ],
-      "updated_at": "2026-10-06T12:39:42Z",
-      "comments": 11,
-      "assignees": [
-        "reshma045"
-      ],
       "score": 79
     },
     {
@@ -838,23 +837,6 @@
       "comments": 15,
       "assignees": [
         "yahia317"
-      ],
-      "score": 77
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8843,
-      "title": "[p5.js 2.0+ Bug Report]: Color String Representation Is Incorrect",
-      "url": "https://github.com/processing/p5.js/issues/8843",
-      "labels": [
-        "Area:Color",
-        "Help Wanted",
-        "p5.js 2.0+"
-      ],
-      "updated_at": "2026-12-11T15:30:49Z",
-      "comments": 10,
-      "assignees": [
-        "noqokhxnh"
       ],
       "score": 77
     },
@@ -1081,8 +1063,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-14T11:17:53Z",
-      "comments": 88,
+      "updated_at": "2026-12-15T06:07:12Z",
+      "comments": 90,
       "assignees": [
         "kkm121"
       ],
@@ -1097,8 +1079,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-14T11:17:30Z",
-      "comments": 52,
+      "updated_at": "2026-12-15T06:07:38Z",
+      "comments": 54,
       "assignees": [
         "ktk-07"
       ],
@@ -1146,8 +1128,8 @@
         "Help Wanted",
         "Area:WebGL"
       ],
-      "updated_at": "2026-12-13T10:45:01Z",
-      "comments": 4,
+      "updated_at": "2026-12-15T18:28:49Z",
+      "comments": 5,
       "assignees": [
         "kumarbisen"
       ],
@@ -1248,6 +1230,23 @@
       "score": 71
     },
     {
+      "repo": "processing/p5.js",
+      "number": 8843,
+      "title": "[p5.js 2.0+ Bug Report]: Color String Representation Is Incorrect",
+      "url": "https://github.com/processing/p5.js/issues/8843",
+      "labels": [
+        "Area:Color",
+        "Help Wanted",
+        "p5.js 2.0+"
+      ],
+      "updated_at": "2026-12-15T18:20:13Z",
+      "comments": 11,
+      "assignees": [
+        "noqokhxnh"
+      ],
+      "score": 70
+    },
+    {
       "repo": "openvinotoolkit/openvino",
       "number": 17502,
       "title": "Contributions Welcome",
@@ -1329,22 +1328,6 @@
       "comments": 18,
       "assignees": [
         "corepacket"
-      ],
-      "score": 68
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 23069,
-      "title": "[Good First Issue]: Possible Conditional Compilation Optimization for type_to_fuse_map",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/23069",
-      "labels": [
-        "good first issue",
-        "no_stale"
-      ],
-      "updated_at": "2026-10-13T14:14:25Z",
-      "comments": 27,
-      "assignees": [
-        "Nishant-ZFYII"
       ],
       "score": 68
     },
@@ -1514,21 +1497,6 @@
       "comments": 6,
       "assignees": [],
       "score": 67
-    },
-    {
-      "repo": "weecology/DeepForest",
-      "number": 646,
-      "title": "`predict_tile()` output is incorrect when multiple GPUs are present",
-      "url": "https://github.com/weecology/DeepForest/issues/646",
-      "labels": [
-        "help wanted"
-      ],
-      "updated_at": "2026-12-12T05:52:23Z",
-      "comments": 2,
-      "assignees": [
-        "henrykironde"
-      ],
-      "score": 66
     },
     {
       "repo": "OSGeo/grass",
