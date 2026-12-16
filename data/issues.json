@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:02:40+00:00",
+  "generated_at": "2026-12-16T13:42:25+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -51,20 +51,6 @@
       ],
       "updated_at": "2026-10-11T10:19:45Z",
       "comments": 4,
-      "assignees": [],
-      "score": 97
-    },
-    {
-      "repo": "weecology/DeepForest",
-      "number": 797,
-      "title": "main.deepforest.predict_file should be able to take in a dataframe, not just a csv file. ",
-      "url": "https://github.com/weecology/DeepForest/issues/797",
-      "labels": [
-        "good first issue",
-        "API"
-      ],
-      "updated_at": "2026-12-15T03:57:55Z",
-      "comments": 10,
       "assignees": [],
       "score": 97
     },
@@ -123,6 +109,21 @@
       "comments": 8,
       "assignees": [],
       "score": 95
+    },
+    {
+      "repo": "OSGeo/grass",
+      "number": 8439,
+      "title": "[Feat] Verify CMake builds with all other generators",
+      "url": "https://github.com/OSGeo/grass/issues/8439",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "CMake"
+      ],
+      "updated_at": "2026-12-15T22:37:38Z",
+      "comments": 0,
+      "assignees": [],
+      "score": 94
     },
     {
       "repo": "gnuradio/gnuradio",
@@ -273,6 +274,20 @@
       ],
       "updated_at": "2026-12-06T18:49:23Z",
       "comments": 7,
+      "assignees": [],
+      "score": 90
+    },
+    {
+      "repo": "weecology/DeepForest",
+      "number": 797,
+      "title": "main.deepforest.predict_file should be able to take in a dataframe, not just a csv file. ",
+      "url": "https://github.com/weecology/DeepForest/issues/797",
+      "labels": [
+        "good first issue",
+        "API"
+      ],
+      "updated_at": "2026-12-16T04:23:34Z",
+      "comments": 12,
       "assignees": [],
       "score": 90
     },
@@ -587,23 +602,6 @@
       "score": 81
     },
     {
-      "repo": "processing/p5.js",
-      "number": 8550,
-      "title": "Add additional WebGL filter stress scenarios to visual regression suite",
-      "url": "https://github.com/processing/p5.js/issues/8550",
-      "labels": [
-        "Enhancement",
-        "Area:Core",
-        "Help Wanted",
-        "Area:WebGL",
-        "Community Input Needed"
-      ],
-      "updated_at": "2026-06-17T22:16:56Z",
-      "comments": 4,
-      "assignees": [],
-      "score": 81
-    },
-    {
       "repo": "openvinotoolkit/openvino",
       "number": 29689,
       "title": "[Good First Issue]: Support torch.nn.functional.affine_grid() in exported PyTorch models",
@@ -706,7 +704,7 @@
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-12-13T03:36:27Z",
+      "updated_at": "2026-12-16T03:50:14Z",
       "comments": 4,
       "assignees": [
         "bw4sz"
@@ -938,6 +936,23 @@
     },
     {
       "repo": "processing/p5.js",
+      "number": 8550,
+      "title": "Add additional WebGL filter stress scenarios to visual regression suite",
+      "url": "https://github.com/processing/p5.js/issues/8550",
+      "labels": [
+        "Enhancement",
+        "Area:Core",
+        "Help Wanted",
+        "Area:WebGL",
+        "Community Input Needed"
+      ],
+      "updated_at": "2026-06-17T22:16:56Z",
+      "comments": 4,
+      "assignees": [],
+      "score": 74
+    },
+    {
+      "repo": "processing/p5.js",
       "number": 8776,
       "title": "Use random() more in p5.strands examples",
       "url": "https://github.com/processing/p5.js/issues/8776",
@@ -1128,8 +1143,8 @@
         "Help Wanted",
         "Area:WebGL"
       ],
-      "updated_at": "2026-12-15T18:28:49Z",
-      "comments": 5,
+      "updated_at": "2026-12-16T05:46:58Z",
+      "comments": 6,
       "assignees": [
         "kumarbisen"
       ],
@@ -1300,23 +1315,6 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 23001,
-      "title": "[Feature Request]: Add clamp functionality to input.preprocess",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/23001",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "feature"
-      ],
-      "updated_at": "2026-10-17T14:21:27Z",
-      "comments": 32,
-      "assignees": [
-        "newbhumika"
-      ],
-      "score": 68
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
       "number": 23004,
       "title": "[Good First Issue]: Implement PostProcess \"mean/scale\" operators method",
       "url": "https://github.com/openvinotoolkit/openvino/issues/23004",
@@ -1328,6 +1326,22 @@
       "comments": 18,
       "assignees": [
         "corepacket"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 23069,
+      "title": "[Good First Issue]: Possible Conditional Compilation Optimization for type_to_fuse_map",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/23069",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-10-13T14:14:25Z",
+      "comments": 27,
+      "assignees": [
+        "Nishant-ZFYII"
       ],
       "score": 68
     },
