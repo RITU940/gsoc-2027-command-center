@@ -1,10 +1,26 @@
 {
-  "generated_at": "2026-12-16T13:42:25+00:00",
+  "generated_at": "2026-12-17T08:47:53+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
   "errors": [],
   "issues": [
+    {
+      "repo": "OSGeo/grass",
+      "number": 1495,
+      "title": "[Bug] r.fillnulls tests no nulls case by using error message text",
+      "url": "https://github.com/OSGeo/grass/issues/1495",
+      "labels": [
+        "bug",
+        "good first issue",
+        "hacktoberfest",
+        "C"
+      ],
+      "updated_at": "2026-12-16T18:18:42Z",
+      "comments": 5,
+      "assignees": [],
+      "score": 100
+    },
     {
       "repo": "processing/p5.js",
       "number": 7820,
@@ -32,8 +48,8 @@
         "Good First Issue",
         "p5.js 2.0+"
       ],
-      "updated_at": "2026-12-02T07:28:00Z",
-      "comments": 6,
+      "updated_at": "2026-12-17T04:18:32Z",
+      "comments": 7,
       "assignees": [],
       "score": 100
     },
@@ -77,8 +93,8 @@
         "good first issue",
         "support_request"
       ],
-      "updated_at": "2026-12-15T11:01:57Z",
-      "comments": 2,
+      "updated_at": "2026-12-17T00:56:27Z",
+      "comments": 3,
       "assignees": [],
       "score": 96
     },
@@ -325,6 +341,21 @@
       "score": 88
     },
     {
+      "repo": "OSGeo/grass",
+      "number": 2185,
+      "title": "[Bug] Some temporal tests can sometimes take more than 4 mins",
+      "url": "https://github.com/OSGeo/grass/issues/2185",
+      "labels": [
+        "bug",
+        "help wanted",
+        "temporal"
+      ],
+      "updated_at": "2026-12-16T18:18:45Z",
+      "comments": 37,
+      "assignees": [],
+      "score": 88
+    },
+    {
       "repo": "gnuradio/gnuradio",
       "number": 3140,
       "title": "backslashes in Windows pathnames not escaped when selecting a QSS theme",
@@ -340,22 +371,6 @@
       "comments": 3,
       "assignees": [],
       "score": 87
-    },
-    {
-      "repo": "OSGeo/grass",
-      "number": 1495,
-      "title": "[Bug] r.fillnulls tests no nulls case by using error message text",
-      "url": "https://github.com/OSGeo/grass/issues/1495",
-      "labels": [
-        "bug",
-        "good first issue",
-        "hacktoberfest",
-        "C"
-      ],
-      "updated_at": "2026-05-08T01:54:50Z",
-      "comments": 5,
-      "assignees": [],
-      "score": 86
     },
     {
       "repo": "OSGeo/grass",
@@ -773,6 +788,23 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
+      "number": 20872,
+      "title": "[Bug]: inconsistent inference results between OpenVINO and ONNX",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/20872",
+      "labels": [
+        "bug",
+        "good first issue",
+        "category: ONNX FE"
+      ],
+      "updated_at": "2026-12-17T01:03:02Z",
+      "comments": 25,
+      "assignees": [
+        "Rahuldrabit"
+      ],
+      "score": 77
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
       "number": 20879,
       "title": "[Bug]: OpenVINO produced inconsistent inference results with ONNX",
       "url": "https://github.com/openvinotoolkit/openvino/issues/20879",
@@ -1006,23 +1038,6 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 20872,
-      "title": "[Bug]: inconsistent inference results between OpenVINO and ONNX",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/20872",
-      "labels": [
-        "bug",
-        "good first issue",
-        "category: ONNX FE"
-      ],
-      "updated_at": "2026-10-24T16:15:00Z",
-      "comments": 24,
-      "assignees": [
-        "Rahuldrabit"
-      ],
-      "score": 73
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
       "number": 23549,
       "title": "[Good First Issue]: [OP CONFORMANCE][TEMPLATE] 2 broadcast tests are failed in op conformance",
       "url": "https://github.com/openvinotoolkit/openvino/issues/23549",
@@ -1037,21 +1052,6 @@
         "GitMilind26"
       ],
       "score": 73
-    },
-    {
-      "repo": "OSGeo/grass",
-      "number": 2185,
-      "title": "[Bug] Some temporal tests can sometimes take more than 4 mins",
-      "url": "https://github.com/OSGeo/grass/issues/2185",
-      "labels": [
-        "bug",
-        "help wanted",
-        "temporal"
-      ],
-      "updated_at": "2026-05-08T01:54:51Z",
-      "comments": 37,
-      "assignees": [],
-      "score": 72
     },
     {
       "repo": "openvinotoolkit/openvino",
