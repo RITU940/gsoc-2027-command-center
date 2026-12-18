@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:47:53+00:00",
+  "generated_at": "2026-12-18T08:41:45+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -602,21 +602,6 @@
       "score": 81
     },
     {
-      "repo": "processing/p5.js",
-      "number": 5902,
-      "title": "setAttributes() invalidates references to earlier canvases",
-      "url": "https://github.com/processing/p5.js/issues/5902",
-      "labels": [
-        "Bug",
-        "Help Wanted",
-        "Area:WebGL"
-      ],
-      "updated_at": "2026-06-20T03:43:23Z",
-      "comments": 8,
-      "assignees": [],
-      "score": 81
-    },
-    {
       "repo": "openvinotoolkit/openvino",
       "number": 29689,
       "title": "[Good First Issue]: Support torch.nn.functional.affine_grid() in exported PyTorch models",
@@ -857,6 +842,25 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
+      "number": 22754,
+      "title": "[Good First Issue]: [OP CONFORMANCE][TEMPLATE] One Reduce op test is failed in op conformance over template",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/22754",
+      "labels": [
+        "good first issue",
+        "category: TEMPLATE",
+        "conformance",
+        "Stale",
+        "no_stale"
+      ],
+      "updated_at": "2026-12-18T00:21:29Z",
+      "comments": 26,
+      "assignees": [
+        "Palakb273"
+      ],
+      "score": 77
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
       "number": 39327,
       "title": "[Bug]: [CPU] CompiledModel::release_memory() keeps the Loop DynamicBuffer, the oneDNN scratchpad and StridedSlice index buffers sized by an earlier large input",
       "url": "https://github.com/openvinotoolkit/openvino/issues/39327",
@@ -945,6 +949,21 @@
       ],
       "updated_at": "2025-03-09T15:35:02Z",
       "comments": 5,
+      "assignees": [],
+      "score": 74
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 5902,
+      "title": "setAttributes() invalidates references to earlier canvases",
+      "url": "https://github.com/processing/p5.js/issues/5902",
+      "labels": [
+        "Bug",
+        "Help Wanted",
+        "Area:WebGL"
+      ],
+      "updated_at": "2026-06-20T03:43:23Z",
+      "comments": 8,
       "assignees": [],
       "score": 74
     },
@@ -1326,22 +1345,6 @@
       "comments": 18,
       "assignees": [
         "corepacket"
-      ],
-      "score": 68
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 23069,
-      "title": "[Good First Issue]: Possible Conditional Compilation Optimization for type_to_fuse_map",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/23069",
-      "labels": [
-        "good first issue",
-        "no_stale"
-      ],
-      "updated_at": "2026-10-13T14:14:25Z",
-      "comments": 27,
-      "assignees": [
-        "Nishant-ZFYII"
       ],
       "score": 68
     },
