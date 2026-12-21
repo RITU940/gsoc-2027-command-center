@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:41:45+00:00",
+  "generated_at": "2026-12-21T09:31:46+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -18,23 +18,6 @@
       ],
       "updated_at": "2026-12-16T18:18:42Z",
       "comments": 5,
-      "assignees": [],
-      "score": 100
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 7820,
-      "title": "[p5.js 2.0 Bug Report]: width/height/options overloads inconsistent/incorrect for typography methods",
-      "url": "https://github.com/processing/p5.js/issues/7820",
-      "labels": [
-        "Documentation",
-        "Area:Typography",
-        "Help Wanted",
-        "p5.js 2.0+",
-        "Patch"
-      ],
-      "updated_at": "2026-11-17T15:19:56Z",
-      "comments": 9,
       "assignees": [],
       "score": 100
     },
@@ -71,6 +54,23 @@
       "score": 97
     },
     {
+      "repo": "processing/p5.js",
+      "number": 7820,
+      "title": "[p5.js 2.0 Bug Report]: width/height/options overloads inconsistent/incorrect for typography methods",
+      "url": "https://github.com/processing/p5.js/issues/7820",
+      "labels": [
+        "Documentation",
+        "Area:Typography",
+        "Help Wanted",
+        "p5.js 2.0+",
+        "Patch"
+      ],
+      "updated_at": "2026-11-17T15:19:56Z",
+      "comments": 9,
+      "assignees": [],
+      "score": 97
+    },
+    {
       "repo": "weecology/DeepForest",
       "number": 1274,
       "title": "PadIfNeeded augmentation is poorly named. It crops as well as pads.",
@@ -82,36 +82,6 @@
       "comments": 7,
       "assignees": [],
       "score": 97
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 39340,
-      "title": "[Bug]:[GPU] IncreasePositionIdsPrecision does not cover YaRN RoPE: rotary angles stay fp16, wrong outputs at long positions",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/39340",
-      "labels": [
-        "bug",
-        "good first issue",
-        "support_request"
-      ],
-      "updated_at": "2026-12-17T00:56:27Z",
-      "comments": 3,
-      "assignees": [],
-      "score": 96
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8103,
-      "title": "[p5.js 2.0 Bug Report]: textToContours() results are browser dependent",
-      "url": "https://github.com/processing/p5.js/issues/8103",
-      "labels": [
-        "Area:Typography",
-        "Help Wanted",
-        "p5.js 2.0+"
-      ],
-      "updated_at": "2026-12-13T21:54:02Z",
-      "comments": 8,
-      "assignees": [],
-      "score": 95
     },
     {
       "repo": "processing/p5.js",
@@ -136,8 +106,8 @@
         "help wanted",
         "CMake"
       ],
-      "updated_at": "2026-12-15T22:37:38Z",
-      "comments": 0,
+      "updated_at": "2026-12-18T17:09:45Z",
+      "comments": 1,
       "assignees": [],
       "score": 94
     },
@@ -356,6 +326,39 @@
       "score": 88
     },
     {
+      "repo": "processing/p5.js",
+      "number": 8103,
+      "title": "[p5.js 2.0 Bug Report]: textToContours() results are browser dependent",
+      "url": "https://github.com/processing/p5.js/issues/8103",
+      "labels": [
+        "Area:Typography",
+        "Help Wanted",
+        "p5.js 2.0+"
+      ],
+      "updated_at": "2026-12-19T03:43:55Z",
+      "comments": 12,
+      "assignees": [],
+      "score": 88
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 8387,
+      "title": "[p5.js 2.0 Bug Report]: Warnings about omitting strokes on high-detail 3D primitives don't use FES",
+      "url": "https://github.com/processing/p5.js/issues/8387",
+      "labels": [
+        "Help Wanted",
+        "Area:WebGL",
+        "Good First Issue",
+        "p5.js 2.0+"
+      ],
+      "updated_at": "2026-12-21T05:13:52Z",
+      "comments": 21,
+      "assignees": [
+        "skyyash"
+      ],
+      "score": 88
+    },
+    {
       "repo": "gnuradio/gnuradio",
       "number": 3140,
       "title": "backslashes in Windows pathnames not escaped when selecting a QSS theme",
@@ -456,23 +459,6 @@
       "score": 85
     },
     {
-      "repo": "openvinotoolkit/openvino",
-      "number": 39337,
-      "title": "[Bug]: [CPU][aarch64] i32 eltwise operations silently lose precision above 2^24",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/39337",
-      "labels": [
-        "bug",
-        "good first issue",
-        "support_request"
-      ],
-      "updated_at": "2026-12-13T15:15:21Z",
-      "comments": 10,
-      "assignees": [
-        "PrashantTakale369"
-      ],
-      "score": 84
-    },
-    {
       "repo": "processing/p5.js",
       "number": 7486,
       "title": "[p5.js 2.0 Beta Bug Report]: Some google fonts don't load",
@@ -485,24 +471,6 @@
       "updated_at": "2026-09-24T17:39:02Z",
       "comments": 27,
       "assignees": [],
-      "score": 84
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8387,
-      "title": "[p5.js 2.0 Bug Report]: Warnings about omitting strokes on high-detail 3D primitives don't use FES",
-      "url": "https://github.com/processing/p5.js/issues/8387",
-      "labels": [
-        "Help Wanted",
-        "Area:WebGL",
-        "Good First Issue",
-        "p5.js 2.0+"
-      ],
-      "updated_at": "2026-10-14T09:56:16Z",
-      "comments": 19,
-      "assignees": [
-        "skyyash"
-      ],
       "score": 84
     },
     {
@@ -534,26 +502,6 @@
       "updated_at": "2026-12-03T15:38:01Z",
       "comments": 22,
       "assignees": [],
-      "score": 83
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8215,
-      "title": "[2.x] Fix dimensional quirk in the `setHeading()` method of `p5.Vector`",
-      "url": "https://github.com/processing/p5.js/issues/8215",
-      "labels": [
-        "Bug",
-        "Area:Math",
-        "Help Wanted",
-        "Good First Issue",
-        "p5.js 2.0+",
-        "Community Input Needed"
-      ],
-      "updated_at": "2026-12-15T05:23:33Z",
-      "comments": 12,
-      "assignees": [
-        "reshma045"
-      ],
       "score": 83
     },
     {
@@ -614,21 +562,6 @@
       "comments": 10,
       "assignees": [
         "Raakshass"
-      ],
-      "score": 79
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 40296,
-      "title": "[CPU] Avoid redundant shape inference in BatchToSpace and SpaceToBatch when attribute inputs are constant",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/40296",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-12-13T15:15:30Z",
-      "comments": 7,
-      "assignees": [
-        "muntasir-396"
       ],
       "score": 79
     },
@@ -849,11 +782,10 @@
         "good first issue",
         "category: TEMPLATE",
         "conformance",
-        "Stale",
         "no_stale"
       ],
-      "updated_at": "2026-12-18T00:21:29Z",
-      "comments": 26,
+      "updated_at": "2026-12-19T00:20:23Z",
+      "comments": 27,
       "assignees": [
         "Palakb273"
       ],
@@ -867,8 +799,8 @@
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-12-13T15:14:03Z",
-      "comments": 15,
+      "updated_at": "2026-12-20T18:54:44Z",
+      "comments": 17,
       "assignees": [
         "yahia317"
       ],
@@ -950,6 +882,23 @@
       "updated_at": "2025-03-09T15:35:02Z",
       "comments": 5,
       "assignees": [],
+      "score": 74
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 39340,
+      "title": "[Bug]:[GPU] IncreasePositionIdsPrecision does not cover YaRN RoPE: rotary angles stay fp16, wrong outputs at long positions",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/39340",
+      "labels": [
+        "bug",
+        "good first issue",
+        "support_request"
+      ],
+      "updated_at": "2026-12-20T06:33:54Z",
+      "comments": 6,
+      "assignees": [
+        "rameshdange5191"
+      ],
       "score": 74
     },
     {
@@ -1138,34 +1087,16 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 33116,
-      "title": "[Good First Issue]: Improve logging for OpenVINO torch.compile feature",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/33116",
+      "number": 40296,
+      "title": "[CPU] Avoid redundant shape inference in BatchToSpace and SpaceToBatch when attribute inputs are constant",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/40296",
       "labels": [
-        "good first issue",
-        "no_stale"
+        "good first issue"
       ],
-      "updated_at": "2026-11-17T13:19:44Z",
-      "comments": 35,
+      "updated_at": "2026-12-20T14:30:32Z",
+      "comments": 11,
       "assignees": [
-        "andersendsa"
-      ],
-      "score": 72
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 7700,
-      "title": "Add a way to clean up image texture resources in WebGL",
-      "url": "https://github.com/processing/p5.js/issues/7700",
-      "labels": [
-        "Feature Request",
-        "Help Wanted",
-        "Area:WebGL"
-      ],
-      "updated_at": "2026-12-16T05:46:58Z",
-      "comments": 6,
-      "assignees": [
-        "kumarbisen"
+        "muntasir-396"
       ],
       "score": 72
     },
@@ -1185,6 +1116,21 @@
       "assignees": [
         "Homaid"
       ],
+      "score": 72
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 8274,
+      "title": "[p5.js 2.0 Bug Report]: That one font test is flaky",
+      "url": "https://github.com/processing/p5.js/issues/8274",
+      "labels": [
+        "Area:Typography",
+        "Help Wanted",
+        "p5.js 2.0+"
+      ],
+      "updated_at": "2026-06-02T15:43:19Z",
+      "comments": 27,
+      "assignees": [],
       "score": 72
     },
     {
@@ -1350,6 +1296,22 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
+      "number": 23069,
+      "title": "[Good First Issue]: Possible Conditional Compilation Optimization for type_to_fuse_map",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/23069",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-10-13T14:14:25Z",
+      "comments": 27,
+      "assignees": [
+        "Nishant-ZFYII"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
       "number": 24996,
       "title": "[Good First Issue]: Extend `PrePostProcessor` module with `Clamp`",
       "url": "https://github.com/openvinotoolkit/openvino/issues/24996",
@@ -1412,6 +1374,22 @@
       "comments": 29,
       "assignees": [
         "VaishnaviOnPC"
+      ],
+      "score": 68
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 33116,
+      "title": "[Good First Issue]: Improve logging for OpenVINO torch.compile feature",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/33116",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-11-17T13:19:44Z",
+      "comments": 35,
+      "assignees": [
+        "andersendsa"
       ],
       "score": 68
     },
@@ -1512,6 +1490,21 @@
       ],
       "updated_at": "2025-12-24T17:40:24Z",
       "comments": 6,
+      "assignees": [],
+      "score": 67
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 7737,
+      "title": "Support for Top-Level Global Mode",
+      "url": "https://github.com/processing/p5.js/issues/7737",
+      "labels": [
+        "Feature Request",
+        "Area:Core",
+        "Help Wanted"
+      ],
+      "updated_at": "2026-06-01T14:08:38Z",
+      "comments": 35,
       "assignees": [],
       "score": 67
     },
