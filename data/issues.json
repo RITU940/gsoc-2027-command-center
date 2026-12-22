@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:31:46+00:00",
+  "generated_at": "2026-12-22T09:27:13+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -78,8 +78,8 @@
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-11-20T14:08:17Z",
-      "comments": 7,
+      "updated_at": "2026-12-21T16:11:36Z",
+      "comments": 8,
       "assignees": [],
       "score": 97
     },
@@ -936,23 +936,6 @@
     },
     {
       "repo": "processing/p5.js",
-      "number": 8550,
-      "title": "Add additional WebGL filter stress scenarios to visual regression suite",
-      "url": "https://github.com/processing/p5.js/issues/8550",
-      "labels": [
-        "Enhancement",
-        "Area:Core",
-        "Help Wanted",
-        "Area:WebGL",
-        "Community Input Needed"
-      ],
-      "updated_at": "2026-06-17T22:16:56Z",
-      "comments": 4,
-      "assignees": [],
-      "score": 74
-    },
-    {
-      "repo": "processing/p5.js",
       "number": 8776,
       "title": "Use random() more in p5.strands examples",
       "url": "https://github.com/processing/p5.js/issues/8776",
@@ -1131,6 +1114,25 @@
       "updated_at": "2026-06-02T15:43:19Z",
       "comments": 27,
       "assignees": [],
+      "score": 72
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 8550,
+      "title": "Add additional WebGL filter stress scenarios to visual regression suite",
+      "url": "https://github.com/processing/p5.js/issues/8550",
+      "labels": [
+        "Enhancement",
+        "Area:Core",
+        "Help Wanted",
+        "Area:WebGL",
+        "Community Input Needed"
+      ],
+      "updated_at": "2026-12-22T07:55:58Z",
+      "comments": 7,
+      "assignees": [
+        "Linomatt"
+      ],
       "score": 72
     },
     {
