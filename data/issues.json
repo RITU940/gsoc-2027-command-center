@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:00:59+00:00",
+  "generated_at": "2026-12-24T09:14:16+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -878,8 +878,8 @@
         "good first issue",
         "support_request"
       ],
-      "updated_at": "2026-12-20T06:33:54Z",
-      "comments": 6,
+      "updated_at": "2026-12-23T16:26:50Z",
+      "comments": 8,
       "assignees": [
         "rameshdange5191"
       ],
@@ -1045,8 +1045,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-15T06:07:38Z",
-      "comments": 54,
+      "updated_at": "2026-12-23T16:25:46Z",
+      "comments": 57,
       "assignees": [
         "ktk-07"
       ],
@@ -1076,8 +1076,8 @@
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-12-20T14:30:32Z",
-      "comments": 11,
+      "updated_at": "2026-12-23T16:27:18Z",
+      "comments": 13,
       "assignees": [
         "muntasir-396"
       ],
