@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:14:16+00:00",
+  "generated_at": "2026-12-25T09:25:32+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -78,8 +78,8 @@
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-12-21T16:11:36Z",
-      "comments": 8,
+      "updated_at": "2026-12-24T19:00:00Z",
+      "comments": 9,
       "assignees": [],
       "score": 97
     },
@@ -459,21 +459,6 @@
       "score": 85
     },
     {
-      "repo": "processing/p5.js",
-      "number": 7486,
-      "title": "[p5.js 2.0 Beta Bug Report]: Some google fonts don't load",
-      "url": "https://github.com/processing/p5.js/issues/7486",
-      "labels": [
-        "Area:Typography",
-        "Help Wanted",
-        "p5.js 2.0+"
-      ],
-      "updated_at": "2026-09-24T17:39:02Z",
-      "comments": 27,
-      "assignees": [],
-      "score": 84
-    },
-    {
       "repo": "gnuradio/gnuradio",
       "number": 2297,
       "title": "Add C++ generation support in GRC to all blocks",
@@ -563,6 +548,21 @@
       "assignees": [
         "Raakshass"
       ],
+      "score": 79
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 7486,
+      "title": "[p5.js 2.0 Beta Bug Report]: Some google fonts don't load",
+      "url": "https://github.com/processing/p5.js/issues/7486",
+      "labels": [
+        "Area:Typography",
+        "Help Wanted",
+        "p5.js 2.0+"
+      ],
+      "updated_at": "2026-09-24T17:39:02Z",
+      "comments": 27,
+      "assignees": [],
       "score": 79
     },
     {
