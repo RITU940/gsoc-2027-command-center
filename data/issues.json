@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:25:32+00:00",
+  "generated_at": "2026-12-28T10:15:38+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -23,6 +23,23 @@
     },
     {
       "repo": "processing/p5.js",
+      "number": 7548,
+      "title": "noSmooth() breaks positioned WEBGL canvas",
+      "url": "https://github.com/processing/p5.js/issues/7548",
+      "labels": [
+        "Bug",
+        "Area:Core",
+        "Help Wanted",
+        "Area:WebGL",
+        "Good First Issue"
+      ],
+      "updated_at": "2026-12-25T11:56:23Z",
+      "comments": 10,
+      "assignees": [],
+      "score": 100
+    },
+    {
+      "repo": "processing/p5.js",
       "number": 9316,
       "title": "[p5.js 2.0+ Bug Report]: createRadio().disable(false) does not re-enable radio inputs",
       "url": "https://github.com/processing/p5.js/issues/9316",
@@ -31,8 +48,8 @@
         "Good First Issue",
         "p5.js 2.0+"
       ],
-      "updated_at": "2026-12-17T04:18:32Z",
-      "comments": 7,
+      "updated_at": "2026-12-27T08:42:20Z",
+      "comments": 8,
       "assignees": [],
       "score": 100
     },
@@ -85,14 +102,15 @@
     },
     {
       "repo": "processing/p5.js",
-      "number": 9296,
-      "title": "[p5.js 2.0+ Bug Report]: key docs needs updating",
-      "url": "https://github.com/processing/p5.js/issues/9296",
+      "number": 7854,
+      "title": "[p5.js 2.0 Bug Report]: IO loadTable test failed",
+      "url": "https://github.com/processing/p5.js/issues/7854",
       "labels": [
-        "Help Wanted"
+        "Help Wanted",
+        "p5.js 2.0+"
       ],
-      "updated_at": "2026-11-25T16:37:53Z",
-      "comments": 8,
+      "updated_at": "2026-12-27T09:14:20Z",
+      "comments": 9,
       "assignees": [],
       "score": 95
     },
@@ -141,23 +159,6 @@
       "score": 93
     },
     {
-      "repo": "processing/p5.js",
-      "number": 7548,
-      "title": "noSmooth() breaks positioned WEBGL canvas",
-      "url": "https://github.com/processing/p5.js/issues/7548",
-      "labels": [
-        "Bug",
-        "Area:Core",
-        "Help Wanted",
-        "Area:WebGL",
-        "Good First Issue"
-      ],
-      "updated_at": "2026-03-18T15:17:13Z",
-      "comments": 9,
-      "assignees": [],
-      "score": 92
-    },
-    {
       "repo": "weecology/DeepForest",
       "number": 1064,
       "title": "Auto log a few images from train and val dataset to self.log",
@@ -169,6 +170,19 @@
       "comments": 3,
       "assignees": [],
       "score": 92
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 9296,
+      "title": "[p5.js 2.0+ Bug Report]: key docs needs updating",
+      "url": "https://github.com/processing/p5.js/issues/9296",
+      "labels": [
+        "Help Wanted"
+      ],
+      "updated_at": "2026-11-25T16:37:53Z",
+      "comments": 8,
+      "assignees": [],
+      "score": 91
     },
     {
       "repo": "gnuradio/gnuradio",
@@ -233,19 +247,6 @@
       ],
       "updated_at": "2026-12-13T08:57:06Z",
       "comments": 10,
-      "assignees": [],
-      "score": 90
-    },
-    {
-      "repo": "sympy/sympy",
-      "number": 23161,
-      "title": "misc nits",
-      "url": "https://github.com/sympy/sympy/issues/23161",
-      "labels": [
-        "good first issue"
-      ],
-      "updated_at": "2026-09-26T20:56:06Z",
-      "comments": 1,
       "assignees": [],
       "score": 90
     },
@@ -459,6 +460,19 @@
       "score": 85
     },
     {
+      "repo": "sympy/sympy",
+      "number": 23161,
+      "title": "misc nits",
+      "url": "https://github.com/sympy/sympy/issues/23161",
+      "labels": [
+        "good first issue"
+      ],
+      "updated_at": "2026-09-26T20:56:06Z",
+      "comments": 1,
+      "assignees": [],
+      "score": 85
+    },
+    {
       "repo": "gnuradio/gnuradio",
       "number": 2297,
       "title": "Add C++ generation support in GRC to all blocks",
@@ -533,6 +547,22 @@
       "comments": 10,
       "assignees": [],
       "score": 81
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 8847,
+      "title": "[p5.js 2.0+ Question]: Stroke Scaling is Different in p5 WebGL and WebGPU",
+      "url": "https://github.com/processing/p5.js/issues/8847",
+      "labels": [
+        "Help Wanted",
+        "Area:WebGL",
+        "p5.js 2.0+",
+        "Area:WebGPU"
+      ],
+      "updated_at": "2026-12-27T19:12:11Z",
+      "comments": 4,
+      "assignees": [],
+      "score": 80
     },
     {
       "repo": "openvinotoolkit/openvino",
@@ -791,22 +821,6 @@
       "score": 77
     },
     {
-      "repo": "processing/p5.js",
-      "number": 8847,
-      "title": "[p5.js 2.0+ Question]: Stroke Scaling is Different in p5 WebGL and WebGPU",
-      "url": "https://github.com/processing/p5.js/issues/8847",
-      "labels": [
-        "Help Wanted",
-        "Area:WebGL",
-        "p5.js 2.0+",
-        "Area:WebGPU"
-      ],
-      "updated_at": "2026-07-24T09:13:23Z",
-      "comments": 3,
-      "assignees": [],
-      "score": 75
-    },
-    {
       "repo": "OSGeo/grass",
       "number": 3406,
       "title": "[Help needed] Adjusting build for code coverage",
@@ -1006,6 +1020,22 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
+      "number": 24996,
+      "title": "[Good First Issue]: Extend `PrePostProcessor` module with `Clamp`",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/24996",
+      "labels": [
+        "good first issue",
+        "no_stale"
+      ],
+      "updated_at": "2026-12-25T19:51:21Z",
+      "comments": 19,
+      "assignees": [
+        "vsd2027"
+      ],
+      "score": 72
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
       "number": 29685,
       "title": "[Good First Issue]: Support torch.sparse.mm() with dense inputs in exported PyTorch models",
       "url": "https://github.com/openvinotoolkit/openvino/issues/29685",
@@ -1029,8 +1059,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-15T06:07:12Z",
-      "comments": 90,
+      "updated_at": "2026-12-25T19:45:37Z",
+      "comments": 92,
       "assignees": [
         "kkm121"
       ],
@@ -1045,8 +1075,8 @@
         "good first issue",
         "no_stale"
       ],
-      "updated_at": "2026-12-23T16:25:46Z",
-      "comments": 57,
+      "updated_at": "2026-12-27T09:21:13Z",
+      "comments": 61,
       "assignees": [
         "ktk-07"
       ],
@@ -1076,8 +1106,8 @@
       "labels": [
         "good first issue"
       ],
-      "updated_at": "2026-12-23T16:27:18Z",
-      "comments": 13,
+      "updated_at": "2026-12-28T06:10:36Z",
+      "comments": 15,
       "assignees": [
         "muntasir-396"
       ],
@@ -1099,21 +1129,6 @@
       "assignees": [
         "Homaid"
       ],
-      "score": 72
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 8274,
-      "title": "[p5.js 2.0 Bug Report]: That one font test is flaky",
-      "url": "https://github.com/processing/p5.js/issues/8274",
-      "labels": [
-        "Area:Typography",
-        "Help Wanted",
-        "p5.js 2.0+"
-      ],
-      "updated_at": "2026-06-02T15:43:19Z",
-      "comments": 27,
-      "assignees": [],
       "score": 72
     },
     {
@@ -1314,22 +1329,6 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 24996,
-      "title": "[Good First Issue]: Extend `PrePostProcessor` module with `Clamp`",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/24996",
-      "labels": [
-        "good first issue",
-        "no_stale"
-      ],
-      "updated_at": "2026-10-17T14:29:57Z",
-      "comments": 17,
-      "assignees": [
-        "vsd2027"
-      ],
-      "score": 68
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
       "number": 29325,
       "title": "[Good First Issue]: enable PIR format for PDPD FE",
       "url": "https://github.com/openvinotoolkit/openvino/issues/29325",
@@ -1492,21 +1491,6 @@
       ],
       "updated_at": "2025-12-24T17:40:24Z",
       "comments": 6,
-      "assignees": [],
-      "score": 67
-    },
-    {
-      "repo": "processing/p5.js",
-      "number": 7737,
-      "title": "Support for Top-Level Global Mode",
-      "url": "https://github.com/processing/p5.js/issues/7737",
-      "labels": [
-        "Feature Request",
-        "Area:Core",
-        "Help Wanted"
-      ],
-      "updated_at": "2026-06-01T14:08:38Z",
-      "comments": 35,
       "assignees": [],
       "score": 67
     },
