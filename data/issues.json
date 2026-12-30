@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:56:17+00:00",
+  "generated_at": "2026-12-30T09:46:56+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -33,8 +33,8 @@
         "Area:WebGL",
         "Good First Issue"
       ],
-      "updated_at": "2026-12-25T11:56:23Z",
-      "comments": 10,
+      "updated_at": "2026-12-30T08:34:21Z",
+      "comments": 12,
       "assignees": [],
       "score": 100
     },
@@ -48,8 +48,8 @@
         "Good First Issue",
         "p5.js 2.0+"
       ],
-      "updated_at": "2026-12-27T08:42:20Z",
-      "comments": 8,
+      "updated_at": "2026-12-29T12:04:46Z",
+      "comments": 9,
       "assignees": [],
       "score": 100
     },
@@ -289,8 +289,8 @@
         "Help Wanted",
         "Required for p5v1 Freeze"
       ],
-      "updated_at": "2026-12-29T06:15:21Z",
-      "comments": 17,
+      "updated_at": "2026-12-29T14:12:20Z",
+      "comments": 18,
       "assignees": [],
       "score": 89
     },
@@ -498,8 +498,8 @@
         "Help Wanted",
         "p5.js 2.0+"
       ],
-      "updated_at": "2026-12-03T15:38:01Z",
-      "comments": 22,
+      "updated_at": "2026-12-29T13:41:21Z",
+      "comments": 23,
       "assignees": [],
       "score": 83
     },
@@ -1151,22 +1151,6 @@
       "score": 72
     },
     {
-      "repo": "processing/p5.js",
-      "number": 9218,
-      "title": "Better error messages for bad property access in p5.strands",
-      "url": "https://github.com/processing/p5.js/issues/9218",
-      "labels": [
-        "Enhancement",
-        "Help Wanted"
-      ],
-      "updated_at": "2026-09-30T00:06:56Z",
-      "comments": 3,
-      "assignees": [
-        "LalitNarayanYadav"
-      ],
-      "score": 72
-    },
-    {
       "repo": "gnuradio/gnuradio",
       "number": 3211,
       "title": "QT Waterfall Sink Display Irregularities",
@@ -1492,6 +1476,22 @@
       "updated_at": "2025-12-24T17:40:24Z",
       "comments": 6,
       "assignees": [],
+      "score": 67
+    },
+    {
+      "repo": "processing/p5.js",
+      "number": 9218,
+      "title": "Better error messages for bad property access in p5.strands",
+      "url": "https://github.com/processing/p5.js/issues/9218",
+      "labels": [
+        "Enhancement",
+        "Help Wanted"
+      ],
+      "updated_at": "2026-09-30T00:06:56Z",
+      "comments": 3,
+      "assignees": [
+        "LalitNarayanYadav"
+      ],
       "score": 67
     },
     {
