@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:47:56+00:00",
+  "generated_at": "2027-01-01T10:06:51+00:00",
   "mode": "live-github-search",
   "note": "Scoped GitHub issue search, not an exhaustive search of all repositories. Recheck assignment, discussion, linked PRs and AI policies.",
   "partial": false,
@@ -755,40 +755,6 @@
     },
     {
       "repo": "openvinotoolkit/openvino",
-      "number": 21177,
-      "title": "[Bug]: Cannot get length of dynamic dimension",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/21177",
-      "labels": [
-        "good first issue",
-        "category: transformations",
-        "support_request"
-      ],
-      "updated_at": "2026-12-01T09:03:39Z",
-      "comments": 41,
-      "assignees": [
-        "Rahuldrabit"
-      ],
-      "score": 77
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
-      "number": 21615,
-      "title": "[Bug]: Port for tensor name x was not found",
-      "url": "https://github.com/openvinotoolkit/openvino/issues/21615",
-      "labels": [
-        "good first issue",
-        "support_request",
-        "category: ONNX FE"
-      ],
-      "updated_at": "2026-12-08T06:52:41Z",
-      "comments": 13,
-      "assignees": [
-        "Rahuldrabit"
-      ],
-      "score": 77
-    },
-    {
-      "repo": "openvinotoolkit/openvino",
       "number": 22754,
       "title": "[Good First Issue]: [OP CONFORMANCE][TEMPLATE] One Reduce op test is failed in op conformance over template",
       "url": "https://github.com/openvinotoolkit/openvino/issues/22754",
@@ -1000,6 +966,40 @@
       "comments": 6,
       "assignees": [],
       "score": 74
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 21175,
+      "title": "[Bug]: Dimension of data input shape along 'axis': 7 must be evenly divisible by 'num_splits' attribute value: 4",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/21175",
+      "labels": [
+        "good first issue",
+        "support_request",
+        "category: ONNX FE"
+      ],
+      "updated_at": "2026-10-12T18:33:00Z",
+      "comments": 19,
+      "assignees": [
+        "geeky33"
+      ],
+      "score": 73
+    },
+    {
+      "repo": "openvinotoolkit/openvino",
+      "number": 21177,
+      "title": "[Bug]: Cannot get length of dynamic dimension",
+      "url": "https://github.com/openvinotoolkit/openvino/issues/21177",
+      "labels": [
+        "good first issue",
+        "category: transformations",
+        "support_request"
+      ],
+      "updated_at": "2026-12-01T09:03:39Z",
+      "comments": 41,
+      "assignees": [
+        "Rahuldrabit"
+      ],
+      "score": 73
     },
     {
       "repo": "openvinotoolkit/openvino",
